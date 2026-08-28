@@ -1,0 +1,586 @@
+{
+  "schema_version": 1,
+  "applied": [
+    {
+      "from": "多多哥",
+      "to": "多东哥",
+      "category": "enemy",
+      "confidence": "project-consistency",
+      "note": "Keep Dodongo identical in dialogue and location names."
+    },
+    {
+      "from": "月亮之泪",
+      "to": "月之泪",
+      "category": "item",
+      "confidence": "project-approved",
+      "note": "Keep Moon's Tear identical in dialogue, item descriptions, and item-name textures."
+    },
+    {
+      "from": "夫妇面具",
+      "to": "鸳鸯面具",
+      "category": "item",
+      "confidence": "project-approved",
+      "note": "Keep Couple's Mask identical in dialogue, item descriptions, notebook entries, and item-name textures."
+    },
+    {
+      "from": "卡非",
+      "to": "卡菲",
+      "category": "character",
+      "confidence": "project-approved",
+      "note": "Keep Kafei identical in dialogue, item descriptions, notebook entries, and item-name textures."
+    },
+    {
+      "from": "克雷米亚 / 克里米亚",
+      "to": "克蕾米娅",
+      "category": "character",
+      "confidence": "project-consistency",
+      "note": "Keep Cremia identical across dialogue, notebook entries, quizzes, and item descriptions."
+    },
+    {
+      "from": "邮箱",
+      "to": "邮筒",
+      "category": "world-object",
+      "confidence": "project-consistency",
+      "note": "The town objects are public postboxes rather than private mailboxes."
+    },
+    {
+      "from": "狂欢节",
+      "to": "嘉年华",
+      "category": "event",
+      "confidence": "project-consistency",
+      "note": "Use 嘉年华 in generic references and 时之嘉年华 for the full Carnival of Time name."
+    },
+    {
+      "from": "熬夜面具",
+      "to": "不眠面具",
+      "category": "item",
+      "confidence": "project-consistency",
+      "note": "Keep All-Night Mask identical in acquisition text, shop dialogue, descriptions, and notebook entries."
+    },
+    {
+      "from": "风之鱼叙事曲",
+      "to": "风鱼之歌",
+      "category": "song",
+      "confidence": "modern-official-style",
+      "note": "Use the Chinese title established by the modern Chinese release and references for Link's Awakening."
+    },
+    {
+      "from": "钟城",
+      "to": "时钟镇",
+      "category": "place",
+      "confidence": "project-approved",
+      "note": "Directional districts use 时钟镇东区、时钟镇西区、时钟镇南区、时钟镇北区."
+    },
+    {
+      "from": "牛奶路",
+      "to": "牛奶之路",
+      "category": "place",
+      "confidence": "project-approved",
+      "note": "Keep Milk Road identical in dialogue, scene titles, notebook entries, and map textures."
+    },
+    {
+      "from": "伍德福尔 / 飞瀑林地",
+      "to": "森林瀑布",
+      "category": "place",
+      "confidence": "project-approved",
+      "note": "Keep Woodfall as 森林瀑布 in dialogue, scene titles, temple names, and map textures."
+    },
+    {
+      "from": "神秘森林",
+      "to": "不可思议的森林",
+      "category": "place",
+      "confidence": "project-approved",
+      "note": "Render Woods of Mystery as 不可思议的森林 in its scene title, signs, and dialogue references."
+    },
+    {
+      "from": "雪头",
+      "to": "雪之巅",
+      "category": "place",
+      "confidence": "project-approved",
+      "note": "Keep Snowhead identical in dialogue, scene titles, temple names, and map textures."
+    },
+    {
+      "from": "雪之巅山区",
+      "to": "雪之巅山脉",
+      "category": "place",
+      "confidence": "project-approved",
+      "note": "Use 雪之巅山脉 when referring to the wider Snowhead mountain region; keep the standalone scene title 雪之巅 unchanged."
+    },
+    {
+      "from": "雪山神殿",
+      "to": "雪之巅神殿",
+      "category": "place",
+      "confidence": "project-approved",
+      "note": "Normalize the remaining legacy Snowhead Temple rendering."
+    },
+    {
+      "from": "佐拉",
+      "to": "卓拉",
+      "category": "race",
+      "confidence": "official-simplified",
+      "note": "Modern official Simplified Chinese Zelda terminology uses 卓拉 for Zora."
+    },
+    {
+      "from": "哥隆",
+      "to": "鼓隆",
+      "category": "race",
+      "confidence": "official-simplified",
+      "note": "Modern official Simplified Chinese Zelda terminology uses 鼓隆 for Goron."
+    },
+    {
+      "from": "丁格尔",
+      "to": "汀空",
+      "category": "character",
+      "confidence": "official-simplified",
+      "note": "Modern official Chinese Zelda terminology uses 汀空 for Tingle, including the 汀空 equipment set."
+    },
+    {
+      "from": "汀格尔",
+      "to": "汀空",
+      "category": "character",
+      "confidence": "official-simplified",
+      "note": "Normalize the interim transliteration to the modern official name."
+    },
+    {
+      "from": "权证 / 权利书",
+      "to": "产权证",
+      "category": "item",
+      "confidence": "project-approved",
+      "note": "Title Deed items use 土地产权证、沼泽产权证、山地产权证、海洋产权证."
+    },
+    {
+      "from": "炸弹人 / 炸弹人帮",
+      "to": "爆弹团",
+      "category": "group",
+      "confidence": "project-approved",
+      "note": "Bombers is a youth group. Individual members are 团员, the leader is 团长, and Bombers' Notebook is 爆弹团笔记."
+    },
+    {
+      "from": "商业德库协会",
+      "to": "德库商业协会",
+      "category": "group",
+      "confidence": "project-approved",
+      "note": "Use the natural Chinese modifier order for the Business Scrub Association."
+    },
+    {
+      "from": "Koume / 姆修拉",
+      "to": "小梅",
+      "category": "character",
+      "confidence": "modern-official-style",
+      "note": "The elder twin witch who operates the boat cruise."
+    },
+    {
+      "from": "Kotake / 科塔克",
+      "to": "小竹",
+      "category": "character",
+      "confidence": "modern-official-style",
+      "note": "The elder twin witch who runs the potion shop."
+    },
+    {
+      "from": "艾波娜",
+      "to": "伊波娜",
+      "category": "character",
+      "confidence": "official-simplified",
+      "note": "Modern official Simplified Chinese Zelda terminology uses 伊波娜 for Epona."
+    },
+    {
+      "from": "飞翔之歌",
+      "to": "翱翔之歌",
+      "category": "song",
+      "confidence": "project-approved",
+      "note": "Keep Song of Soaring identical in messages and item-name textures."
+    },
+    {
+      "from": "征兵官，维森",
+      "to": "征兵官 维森",
+      "category": "layout",
+      "confidence": "project-approved",
+      "note": "Use a space rather than a comma between a signatory's role and name."
+    },
+    {
+      "from": "不来梅面具 / 布莱梅面具",
+      "to": "布雷门面具",
+      "category": "item",
+      "confidence": "project-approved",
+      "note": "Keep Bremen Mask identical in item descriptions, dialogue, notebook entries, and textures."
+    },
+    {
+      "from": "钩锁",
+      "to": "钩索",
+      "category": "item",
+      "confidence": "modern-official-style",
+      "note": "Keep Hookshot identical in acquisition text, dialogue, item descriptions, and item-name textures."
+    },
+    {
+      "from": "奥多瓦 / 奥多瓦的残骸",
+      "to": "奥多尔瓦 / 奥多尔瓦的亡骸",
+      "category": "boss",
+      "confidence": "project-consistency",
+      "note": "Keep Odolwa and its remains identical in acquisition text, descriptions, and textures."
+    },
+    {
+      "from": "盖奥格 / 盖奥格的残骸",
+      "to": "乔尔格 / 乔尔格的亡骸",
+      "category": "boss",
+      "confidence": "project-consistency",
+      "note": "Keep Gyorg and its remains identical in acquisition text, descriptions, and textures."
+    },
+    {
+      "from": "双生魔 / 特温摩尔德",
+      "to": "双生莫尔德",
+      "category": "boss",
+      "confidence": "project-consistency",
+      "note": "Keep Twinmold and its remains identical in acquisition text, descriptions, and textures."
+    },
+    {
+      "from": "写生箱",
+      "to": "照相箱",
+      "category": "item",
+      "confidence": "project-approved",
+      "note": "Use the functional Chinese name consistently in text and item-name textures."
+    },
+    {
+      "from": "木乃伊面具",
+      "to": "吉波得面具",
+      "category": "item",
+      "confidence": "official-simplified-style",
+      "note": "Modern official Simplified Chinese Zelda terminology uses 吉波得 for Gibdo."
+    },
+    {
+      "from": "吉布多",
+      "to": "吉波得",
+      "category": "enemy",
+      "confidence": "official-simplified-style",
+      "note": "Use the modern official Simplified Chinese rendering of Gibdo in enemy names and mask names."
+    },
+    {
+      "from": "加洛",
+      "to": "加罗",
+      "category": "character",
+      "confidence": "project-approved",
+      "note": "Keep the Garo clan and Garo's Mask rendering consistent across dialogue and item text."
+    },
+    {
+      "from": "流浪精灵 / 迷途精灵",
+      "to": "迷途精灵",
+      "category": "character",
+      "confidence": "project-approved",
+      "note": "Keep Stray Fairy identical in acquisition text, descriptions, quest status, and textures."
+    },
+    {
+      "from": "卡玛罗",
+      "to": "卡玛洛",
+      "category": "character",
+      "confidence": "project-approved",
+      "note": "Keep Kamaro and Kamaro's Mask consistent with the item-name texture."
+    },
+    {
+      "from": "ReDead",
+      "to": "死亡僵尸",
+      "category": "enemy",
+      "confidence": "official-simplified",
+      "note": "Use 死亡僵尸, the official Simplified Chinese name established by The Legend of Zelda: Echoes of Wisdom (塞尔达传说 智慧的再现)."
+    },
+    {
+      "from": "金刚剑",
+      "to": "金刚之剑",
+      "category": "item",
+      "confidence": "project-approved",
+      "note": "Keep Gilded Sword identical in acquisition text, descriptions, and textures."
+    },
+    {
+      "from": "冰冻箭",
+      "to": "寒冰箭",
+      "category": "item",
+      "confidence": "modern-official-style",
+      "note": "Use the modern elemental-arrow naming pattern."
+    },
+    {
+      "from": "罗玛尼恰特",
+      "to": "罗曼妮特酿",
+      "category": "item",
+      "confidence": "project-approved",
+      "note": "Keep Chateau Romani identical in dialogue, descriptions, and textures."
+    },
+    {
+      "from": "戈曼团长面具 / 团长面具",
+      "to": "马戏团团长面具",
+      "category": "item",
+      "confidence": "project-approved",
+      "note": "Use the complete mask name in acquisition text, descriptions, notebook entries, and textures."
+    },
+    {
+      "from": "彻夜面具",
+      "to": "不眠面具",
+      "category": "item",
+      "confidence": "project-approved",
+      "note": "Keep All-Night Mask identical in acquisition text, descriptions, dialogue, and textures."
+    },
+    {
+      "from": "妖婆 / 大妖婆 / 魄 / 巨魄 / 大幽灵",
+      "to": "妖灵 / 大妖灵",
+      "category": "item",
+      "confidence": "hwde-derived",
+      "note": "Use 妖灵 for Poe and the directly attested Hyrule Warriors translation 大妖灵 for Big Poe. This rule is item/enemy-specific and must not replace generic 幽灵 wording."
+    },
+    {
+      "from": "砂金 / 金粉",
+      "to": "碎金砂",
+      "category": "item",
+      "confidence": "project-approved",
+      "note": "Keep Gold Dust identical in dialogue, acquisition text, descriptions, and textures."
+    },
+    {
+      "from": "大炸弹",
+      "to": "火药桶",
+      "category": "item",
+      "confidence": "project-approved",
+      "note": "Use 火药桶 for Powder Keg everywhere; ordinary bomb-size wording must not replace the item name."
+    },
+    {
+      "from": "罗玛尼面具",
+      "to": "罗曼妮面具",
+      "category": "item",
+      "confidence": "project-approved",
+      "note": "Keep Romani's Mask consistent with 罗曼妮牧场 and the item-name texture."
+    },
+    {
+      "from": "大号箭筒 / 最大号箭筒 / 最大箭筒 / 大号炸弹袋 / 最大号炸弹袋 / 最大炸弹袋",
+      "to": "大箭筒 / 超大箭筒 / 大炸弹袋 / 超大炸弹袋",
+      "category": "item",
+      "confidence": "project-approved",
+      "note": "Use the same upgrade names in acquisition text, pause descriptions, merchant dialogue, and textures."
+    },
+    {
+      "from": "白色沃尔福斯 / 白狼",
+      "to": "白狼战士",
+      "category": "enemy",
+      "confidence": "official-simplified",
+      "note": "Use the official Simplified Chinese Echoes of Wisdom name for White Wolfos in enemy hints and area warnings."
+    },
+    {
+      "from": "沃尔福斯",
+      "to": "野狼战士",
+      "category": "enemy",
+      "confidence": "official-simplified",
+      "note": "Use the official Simplified Chinese Echoes of Wisdom name for Wolfos."
+    },
+    {
+      "from": "鸟怪",
+      "to": "呱艾鸟",
+      "category": "enemy",
+      "confidence": "official-simplified",
+      "note": "Use the official Simplified Chinese Echoes of Wisdom name for Guay."
+    },
+    {
+      "from": "飞花 / 飞花幼虫",
+      "to": "匹哈特 / 匹哈特幼虫",
+      "category": "enemy",
+      "confidence": "official-simplified-style",
+      "note": "Peahat follows the official Simplified Chinese Echoes of Wisdom name; Peahat Larva derives consistently from that official base name."
+    },
+    {
+      "from": "冰冻怪",
+      "to": "弗里扎德",
+      "category": "enemy",
+      "confidence": "official-simplified",
+      "note": "Use the official Simplified Chinese Echoes of Wisdom name for Freezard."
+    },
+    {
+      "from": "阿莫斯 / 阿尔莫斯 / 死亡阿尔莫斯",
+      "to": "阿默斯 / 死亡阿默斯",
+      "category": "enemy",
+      "confidence": "official-simplified-style",
+      "note": "Armos follows the official Simplified Chinese Echoes of Wisdom name; Death Armos keeps the same official base rendering."
+    },
+    {
+      "from": "比莫斯",
+      "to": "彼默斯",
+      "category": "enemy",
+      "confidence": "official-simplified",
+      "note": "Use the project-approved Beamos name."
+    },
+    {
+      "from": "蓝色水黾",
+      "to": "玻石虫",
+      "category": "enemy",
+      "confidence": "official-simplified-style",
+      "note": "Blue Tektite adopts 玻石虫 from the official Simplified Chinese Tektite name; this is a near-name match because the Majora's Mask English name includes Blue."
+    },
+    {
+      "from": "迪诺弗斯",
+      "to": "恐龙战士",
+      "category": "enemy",
+      "confidence": "official-simplified-style",
+      "note": "Dinolfos is translated compositionally as 恐龙战士, following the official Simplified Chinese Lizalfos rendering 蜥蜴战士."
+    },
+    {
+      "from": "利弗 / 沙漠虫",
+      "to": "利巴",
+      "category": "enemy",
+      "confidence": "official-simplified",
+      "note": "Use the official Simplified Chinese Echoes of Wisdom name for Leever."
+    },
+    {
+      "from": "岩石里脊",
+      "to": "里脊岩",
+      "category": "item",
+      "confidence": "project-approved",
+      "note": "Use 里脊岩 consistently for Rock Sirloin in Goron dialogue."
+    },
+    {
+      "from": "交易所",
+      "to": "杂货店",
+      "category": "place",
+      "confidence": "project-approved",
+      "note": "Trading Post is the Clock Town general-goods shop. Keep its scene title, door sign, dialogue references, and textures identical."
+    },
+    {
+      "from": "爆弹店",
+      "to": "炸弹店",
+      "category": "place",
+      "confidence": "project-approved",
+      "note": "Bomb Shop is the shop name; keep it distinct from 爆弹团, the Bombers youth group."
+    },
+    {
+      "from": "音乐盒屋",
+      "to": "八音盒屋",
+      "category": "place",
+      "confidence": "project-approved",
+      "note": "Music Box House is the Clock Town-area location; use 八音盒屋 in scene titles, signs, and references."
+    },
+    {
+      "from": "特美那平原 / 塔米纳平原",
+      "to": "特美那平原",
+      "category": "place",
+      "confidence": "project-approved",
+      "note": "Use 特美那平原 consistently in the scene title, Kamaro notebook entry, and dialogue references."
+    },
+    {
+      "from": "伊卡纳城堡",
+      "to": "伊卡纳古城",
+      "category": "place",
+      "confidence": "project-approved",
+      "note": "Ancient Castle of Ikana and Ikana Castle refer to the same location in this project; scene title and narrative references now use 伊卡纳古城."
+    },
+    {
+      "from": "旅游咨询处",
+      "to": "沼泽观光中心",
+      "category": "place",
+      "confidence": "project-approved",
+      "note": "Tourist Information is the swamp tourist center; keep the scene title, sign, and dialogue aligned."
+    },
+    {
+      "from": "哈尼与达令商店 / 哈尼与达令的商店 / 蜜恋小铺",
+      "to": "蜜恋游戏馆",
+      "category": "place",
+      "confidence": "project-approved",
+      "note": "Render Honey & Darling's Shop as 蜜恋游戏馆 in its scene title, sign, and dialogue references."
+    },
+    {
+      "from": "宝箱商店",
+      "to": "宝箱店",
+      "category": "place",
+      "confidence": "project-approved",
+      "note": "Treasure Chest Shop is rendered as 宝箱店 throughout the scene title, sign, and dialogue."
+    },
+    {
+      "from": "牛奶村",
+      "to": "牛奶之乡",
+      "category": "place",
+      "confidence": "project-approved",
+      "note": "Use 牛奶之乡 in the Romani Ranch sign/title instead of the surviving literal variant 牛奶村."
+    },
+    {
+      "from": "精灵之泉",
+      "to": "大精灵之泉",
+      "category": "place",
+      "confidence": "project-approved",
+      "note": "Use 大精灵之泉 for Great Fairy's Fountain in scene titles and dialogue references."
+    },
+    {
+      "from": "戈曼",
+      "to": "戈尔曼",
+      "category": "character",
+      "confidence": "project-approved",
+      "note": "Keep Gorman, the Gorman troupe and brothers, and 戈尔曼赛道 consistent across dialogue, notebook entries, signs, and scene titles."
+    },
+    {
+      "from": "墓地地下",
+      "to": "墓地之下",
+      "category": "place",
+      "confidence": "project-approved",
+      "note": "Use the scene-title wording 墓地之下 for Beneath the Graveyard."
+    }
+  ],
+  "verified_current_terms": [
+    "海拉鲁",
+    "德库",
+    "魔吉拉",
+    "卢比",
+    "希卡",
+    "汀空"
+  ],
+  "syntax_replacements": [
+    {
+      "from": "[0A}",
+      "to": "[0A]",
+      "note": "Repair a malformed raw-byte closing bracket."
+    },
+    {
+      "from": "{c5}",
+      "to": "{C5}",
+      "note": "Normalize a lowercase color control token."
+    },
+    {
+      "from": "{\\/n}",
+      "to": "{\\n}",
+      "note": "Repair a malformed newline token."
+    },
+    {
+      "from": "{1}",
+      "to": "{C1}",
+      "note": "Repair a missing color-token prefix."
+    }
+  ],
+  "address_replacements": {
+    "A4520E": [
+      { "from": "{幸运！", "to": "幸运！" }
+    ],
+    "A4540A": [
+      { "from": "{……嗯？", "to": "……嗯？" }
+    ],
+    "A45442": [
+      { "from": "{先生，你的", "to": "先生，你的" }
+    ],
+    "A45859": [
+      { "from": "{:你那匹", "to": "你那匹" }
+    ]
+  },
+  "needs_review": [
+    {
+      "term": "泰柔",
+      "reason": "Majora's Mask has no official Simplified Chinese release; character-name conventions differ by source."
+    },
+    {
+      "term": "泰尔",
+      "reason": "Majora's Mask has no official Simplified Chinese release; character-name conventions differ by source."
+    },
+    {
+      "term": "伊卡纳",
+      "reason": "Series-specific place name without a confirmed official Simplified Chinese source."
+    },
+    {
+      "term": "罗曼妮",
+      "reason": "Character and ranch name without a confirmed official Simplified Chinese source."
+    },
+    {
+      "term": "安珠",
+      "reason": "Community translations vary between 安珠 and 安洁; do not change without an authoritative source."
+    },
+    {
+      "term": "希卡西",
+      "reason": "Shikashi has no confirmed official Simplified Chinese rendering; current project choice is a direct transliteration."
+    }
+  ]
+}

@@ -1,0 +1,2989 @@
+{
+  "accepted": 335,
+  "accepted_sources": 335,
+  "deduplicated": [],
+  "rejected": 8,
+  "items": [
+    {
+      "source": "gItemNameAllNightMaskENGTex.png",
+      "label": "不眠面具",
+      "score": 0.00106619,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#6DDFD26A#3#0_all.dds",
+      "status": "accepted",
+      "rice": "6ddfd26a#3#0",
+      "rt64": "ee4107fe4ca23023"
+    },
+    {
+      "source": "gItemNameBigKeyENGTex.png",
+      "label": "首领房间的钥匙",
+      "score": 0.0007442,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#F3B1E50B#3#0_all.dds",
+      "status": "accepted",
+      "rice": "f3b1e50b#3#0",
+      "rt64": "14e73c3f26be6b3e"
+    },
+    {
+      "source": "gItemNameBigPoeENGTex.png",
+      "label": "大妖灵",
+      "score": 0.0006804,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#85EA5397#3#0_all.dds",
+      "status": "accepted",
+      "rice": "85ea5397#3#0",
+      "rt64": "acfd243b55001ea3"
+    },
+    {
+      "source": "gItemNameBlastMaskENGTex.png",
+      "label": "爆炸面具",
+      "score": 0.00087941,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#99578FAE#3#0_all.dds",
+      "status": "accepted",
+      "rice": "99578fae#3#0",
+      "rt64": "e07d0b8fa9d8554f"
+    },
+    {
+      "source": "gItemNameBlueFireENGTex.png",
+      "label": "蓝色火焰",
+      "score": 0.00065488,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#998F841C#3#0_all.dds",
+      "status": "accepted",
+      "rice": "998f841c#3#0",
+      "rt64": "312e6aa6e55e94cb"
+    },
+    {
+      "source": "gItemNameBluePotionENGTex.png",
+      "label": "蓝色药水",
+      "score": 0.00078832,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#AC4A494B#3#0_all.dds",
+      "status": "accepted",
+      "rice": "ac4a494b#3#0",
+      "rt64": "814c1b17b286579f"
+    },
+    {
+      "source": "gItemNameBombBag20ENGTex.png",
+      "label": "炸弹袋",
+      "score": 0.0013847,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#3BDE5905#3#0_all.dds",
+      "status": "accepted",
+      "rice": "3bde5905#3#0",
+      "rt64": "3db2a05abf7d4f09"
+    },
+    {
+      "source": "gItemNameBombBag30ENGTex.png",
+      "label": "大炸弹袋",
+      "score": 0.00140997,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#52D84A26#3#0_all.dds",
+      "status": "accepted",
+      "rice": "52d84a26#3#0",
+      "rt64": "2ace69ab63d90d81"
+    },
+    {
+      "source": "gItemNameBombBag40ENGTex.png",
+      "label": "超大炸弹袋",
+      "score": 0.0013484,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#C2BF6514#3#0_all.dds",
+      "status": "accepted",
+      "rice": "c2bf6514#3#0",
+      "rt64": "d3b5d2edc3f70391"
+    },
+    {
+      "source": "gItemNameBombchuENGTex.png",
+      "label": "炸弹鼠",
+      "score": 0.00070064,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#D0BD6B6F#3#0_all.dds",
+      "status": "accepted",
+      "rice": "d0bd6b6f#3#0",
+      "rt64": "d2b7fbc7961b9253"
+    },
+    {
+      "source": "gItemNameBombENGTex.png",
+      "label": "炸弹",
+      "score": 0.00055208,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#2734A74E#3#0_all.dds",
+      "status": "accepted",
+      "rice": "2734a74e#3#0",
+      "rt64": "62f1af26aed47342"
+    },
+    {
+      "source": "gItemNameBombersNotebookENGTex.png",
+      "label": "爆弹团笔记",
+      "score": 0.00132701,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#6D61F242#3#0_all.dds",
+      "status": "accepted",
+      "rice": "6d61f242#3#0",
+      "rt64": "ebeaf917a8fb83b8"
+    },
+    {
+      "source": "gItemNameBremenMaskENGTex.png",
+      "label": "布雷门面具",
+      "score": 0.0009265,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#755FEAFC#3#0_all.dds",
+      "status": "accepted",
+      "rice": "755feafc#3#0",
+      "rt64": "5b7550d1c11f17b6"
+    },
+    {
+      "source": "gItemNameBugENGTex.png",
+      "label": "虫子",
+      "score": 0.0004864,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#F111D916#3#0_all.dds",
+      "status": "accepted",
+      "rice": "f111d916#3#0",
+      "rt64": "02781ac3d777ec4e"
+    },
+    {
+      "source": "gItemNameBunnyHoodENGTex.png",
+      "label": "兔子头箍",
+      "score": 0.00085324,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#18391DCF#3#0_all.dds",
+      "status": "accepted",
+      "rice": "18391dcf#3#0",
+      "rt64": "9965a2369953bc6e"
+    },
+    {
+      "source": "gItemNameCaptainsHatENGTex.png",
+      "label": "队长帽子",
+      "score": 0.00103334,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#A2FC7053#3#0_all.dds",
+      "status": "accepted",
+      "rice": "a2fc7053#3#0",
+      "rt64": "c9ff90caa2d922e3"
+    },
+    {
+      "source": "gItemNameChateauRomaniENGTex.png",
+      "label": "罗曼妮特酿",
+      "score": 0.00105238,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#60B30731#3#0_all.dds",
+      "status": "accepted",
+      "rice": "60b30731#3#0",
+      "rt64": "1c2ab8ecef2b0f2e"
+    },
+    {
+      "source": "gItemNameCircusLeadersMaskENGTex.png",
+      "label": "马戏团团长面具",
+      "score": 0.0014141,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#BDCD7DC9#3#0_all.dds",
+      "status": "accepted",
+      "rice": "bdcd7dc9#3#0",
+      "rt64": "369b8ebec0110f95"
+    },
+    {
+      "source": "gItemNameCompassENGTex.png",
+      "label": "罗盘",
+      "score": 0.00089653,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#394CDE76#3#0_all.dds",
+      "status": "accepted",
+      "rice": "394cde76#3#0",
+      "rt64": "047523f0ace08ef8"
+    },
+    {
+      "source": "gItemNameCouplesMaskENGTex.png",
+      "label": "鸳鸯面具",
+      "score": 0.00117216,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#47FD6800#3#0_all.dds",
+      "status": "accepted",
+      "rice": "47fd6800#3#0",
+      "rt64": "6f72e0b0f7b25969"
+    },
+    {
+      "source": "gItemNameDekuMaskENGTex.png",
+      "label": "德库面具",
+      "score": 0.00087336,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#1910C58E#3#0_all.dds",
+      "status": "accepted",
+      "rice": "1910c58e#3#0",
+      "rt64": "d293023194ff298d"
+    },
+    {
+      "source": "gItemNameDekuNutENGTex.png",
+      "label": "德库坚果",
+      "score": 0.00074093,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#D5D34836#3#0_all.dds",
+      "status": "accepted",
+      "rice": "d5d34836#3#0",
+      "rt64": "cfdae41caf1151dc"
+    },
+    {
+      "source": "gItemNameDekuPrincessENGTex.png",
+      "label": "德库公主",
+      "score": 0.00098875,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#E0A1EEC0#3#0_all.dds",
+      "status": "accepted",
+      "rice": "e0a1eec0#3#0",
+      "rt64": "d2c418f5b4575f2a"
+    },
+    {
+      "source": "gItemNameDekuStickENGTex.png",
+      "label": "德库木棒",
+      "score": 0.0008831,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#0440680C#3#0_all.dds",
+      "status": "accepted",
+      "rice": "0440680c#3#0",
+      "rt64": "86b98c3948ebf9d0"
+    },
+    {
+      "source": "gItemNameDonGerosMaskENGTex.png",
+      "label": "唐·盖洛面具",
+      "score": 0.00130862,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#FF979CEA#3#0_all.dds",
+      "status": "accepted",
+      "rice": "ff979cea#3#0",
+      "rt64": "93b37fbb33c0228f"
+    },
+    {
+      "source": "gItemNameDungeonMapENGTex.png",
+      "label": "迷宫地图",
+      "score": 0.00096286,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#D9606CF2#3#0_all.dds",
+      "status": "accepted",
+      "rice": "d9606cf2#3#0",
+      "rt64": "0d72c531a1c61bcd"
+    },
+    {
+      "source": "gItemNameElegyOfEmptynessENGTex.png",
+      "label": "虚空挽歌",
+      "score": 0.0011995,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#3D7AD393#3#0_all.dds",
+      "status": "accepted",
+      "rice": "3d7ad393#3#0",
+      "rt64": "1560b2f63f70b439"
+    },
+    {
+      "source": "gItemNameEmptyBottleENGTex.png",
+      "label": "空瓶",
+      "score": 0.00090641,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#60B29160#3#0_all.dds",
+      "status": "accepted",
+      "rice": "60b29160#3#0",
+      "rt64": "b2019dd70ab02e1d"
+    },
+    {
+      "source": "gItemNameEponasSongENGTex.png",
+      "label": "伊波娜之歌",
+      "score": 0.00110485,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#1AA5EECB#3#0_all.dds",
+      "status": "accepted",
+      "rice": "1aa5eecb#3#0",
+      "rt64": "c202f9c3192e400f"
+    },
+    {
+      "source": "gItemNameFairyENGTex.png",
+      "label": "精灵",
+      "score": 0.00059656,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#239AB367#3#0_all.dds",
+      "status": "accepted",
+      "rice": "239ab367#3#0",
+      "rt64": "eed654ade2a7d130"
+    },
+    {
+      "source": "gItemNameFierceDeitysMaskENGTex.png",
+      "label": "鬼神面具",
+      "score": 0.00134267,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#A8E5FC01#3#0_all.dds",
+      "status": "accepted",
+      "rice": "a8e5fc01#3#0",
+      "rt64": "94755387a6e5f408"
+    },
+    {
+      "source": "gItemNameFireArrowENGTex.png",
+      "label": "火焰箭",
+      "score": 0.00127321,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#2316A8A1#3#0_all.dds",
+      "status": "accepted",
+      "rice": "2316a8a1#3#0",
+      "rt64": "23cb07a217259a14"
+    },
+    {
+      "source": "gItemNameFishENGTex.png",
+      "label": "鱼",
+      "score": 0.00042178,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#F70FAF8C#3#0_all.dds",
+      "status": "accepted",
+      "rice": "f70faf8c#3#0",
+      "rt64": "e04f66ec8c4f6a37"
+    },
+    {
+      "source": "gItemNameFullMilkENGTex.png",
+      "label": "牛奶",
+      "score": 0.00048663,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#98C5F834#3#0_all.dds",
+      "status": "accepted",
+      "rice": "98c5f834#3#0",
+      "rt64": "5c90cdccd9245c29"
+    },
+    {
+      "source": "gItemNameGarosMaskENGTex.png",
+      "label": "加罗面具",
+      "score": 0.00109625,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#F984D28A#3#0_all.dds",
+      "status": "accepted",
+      "rice": "f984d28a#3#0",
+      "rt64": "2300e07cb2329d37"
+    },
+    {
+      "source": "gItemNameGiantsMaskENGTex.png",
+      "label": "巨人面具",
+      "score": 0.00106464,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#D7331E13#3#0_all.dds",
+      "status": "accepted",
+      "rice": "d7331e13#3#0",
+      "rt64": "56338b66f6d3dce2"
+    },
+    {
+      "source": "gItemNameGibdoMaskENGTex.png",
+      "label": "吉波得面具",
+      "score": 0.00098789,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#ACAEC6BA#3#0_all.dds",
+      "status": "accepted",
+      "rice": "acaec6ba#3#0",
+      "rt64": "1178b8a1972f78fb"
+    },
+    {
+      "source": "gItemNameGildedSwordENGTex.png",
+      "label": "金刚之剑",
+      "score": 0.00108291,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#7F72EFD7#3#0_all.dds",
+      "status": "accepted",
+      "rice": "7f72efd7#3#0",
+      "rt64": "5ece21fd1e03019a"
+    },
+    {
+      "source": "gItemNameGohtsRemainsENGTex.png",
+      "label": "戈特的亡骸",
+      "score": 0.00111943,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#9C245796#3#0_all.dds",
+      "status": "accepted",
+      "rice": "9c245796#3#0",
+      "rt64": "d39126f3fb80a945"
+    },
+    {
+      "source": "gItemNameGoldDustENGTex.png",
+      "label": "碎金砂",
+      "score": 0.00086517,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#01EFD8C4#3#0_all.dds",
+      "status": "accepted",
+      "rice": "01efd8c4#3#0",
+      "rt64": "b66b59cffcba182c"
+    },
+    {
+      "source": "gItemNameGoronLullabyENGTex.png",
+      "label": "鼓隆摇篮曲",
+      "score": 0.00102279,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#91521C1C#3#0_all.dds",
+      "status": "accepted",
+      "rice": "91521c1c#3#0",
+      "rt64": "919a4dc687f2b38b"
+    },
+    {
+      "source": "gItemNameGoronMaskENGTex.png",
+      "label": "鼓隆面具",
+      "score": 0.00103748,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#B58A2E78#3#0_all.dds",
+      "status": "accepted",
+      "rice": "b58a2e78#3#0",
+      "rt64": "660e37b7f6e08b3e"
+    },
+    {
+      "source": "gItemNameGreatFairysMaskENGTex.png",
+      "label": "大精灵面具",
+      "score": 0.00138313,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#326F38A3#3#0_all.dds",
+      "status": "accepted",
+      "rice": "326f38a3#3#0",
+      "rt64": "cc61cf3c10b495a7"
+    },
+    {
+      "source": "gItemNameGreatFairysSwordENGTex.png",
+      "label": "大精灵之剑",
+      "score": 0.00148682,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#6D16C29D#3#0_all.dds",
+      "status": "accepted",
+      "rice": "6d16c29d#3#0",
+      "rt64": "05c991887a7cd772"
+    },
+    {
+      "source": "gItemNameGreenPotionENGTex.png",
+      "label": "绿色药水",
+      "score": 0.00096044,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#6A4A1049#3#0_all.dds",
+      "status": "accepted",
+      "rice": "6a4a1049#3#0",
+      "rt64": "042ef75b9795a32e"
+    },
+    {
+      "source": "gItemNameGyorgsRemainsENGTex.png",
+      "label": "乔尔格的亡骸",
+      "score": 0.00123551,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#E7487700#3#0_all.dds",
+      "status": "accepted",
+      "rice": "e7487700#3#0",
+      "rt64": "633848465460dfb7"
+    },
+    {
+      "source": "gItemNameHalfMilkENGTex.png",
+      "label": "牛奶（1/2）",
+      "score": 0.00094239,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#ACDD526B#3#0_all.dds",
+      "status": "accepted",
+      "rice": "acdd526b#3#0",
+      "rt64": "7145e692469c00e9"
+    },
+    {
+      "source": "gItemNameHerosBowENGTex.png",
+      "label": "勇者之弓",
+      "score": 0.00096063,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#127F3506#3#0_all.dds",
+      "status": "accepted",
+      "rice": "127f3506#3#0",
+      "rt64": "ebe31440f75f3457"
+    },
+    {
+      "source": "gItemNameHerosShieldENGTex.png",
+      "label": "勇者之盾",
+      "score": 0.00101794,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#895F57E2#3#0_all.dds",
+      "status": "accepted",
+      "rice": "895f57e2#3#0",
+      "rt64": "9511ec554ed1f790"
+    },
+    {
+      "source": "gItemNameHookshotENGTex.png",
+      "label": "钩索",
+      "score": 0.00076758,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#D382DD1C#3#0_all.dds",
+      "status": "accepted",
+      "rice": "d382dd1c#3#0",
+      "rt64": "b3a91d51a380c6ff"
+    },
+    {
+      "source": "gItemNameHotSpringWaterENGTex.png",
+      "label": "温泉水",
+      "score": 0.0012488,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#DD307C4D#3#0_all.dds",
+      "status": "accepted",
+      "rice": "dd307c4d#3#0",
+      "rt64": "7e0d520a7d9558fe"
+    },
+    {
+      "source": "gItemNameIceArrowENGTex.png",
+      "label": "寒冰箭",
+      "score": 0.00126952,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#11D3A6B1#3#0_all.dds",
+      "status": "accepted",
+      "rice": "11d3a6b1#3#0",
+      "rt64": "a8aff911560a1d31"
+    },
+    {
+      "source": "gItemNameKafeisMaskENGTex.png",
+      "label": "卡菲面具",
+      "score": 0.00102989,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#5D51128A#3#0_all.dds",
+      "status": "accepted",
+      "rice": "5d51128a#3#0",
+      "rt64": "50c8cb143830407a"
+    },
+    {
+      "source": "gItemNameKamarosMaskENGTex.png",
+      "label": "卡玛洛面具",
+      "score": 0.00114322,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#1CB2F6AB#3#0_all.dds",
+      "status": "accepted",
+      "rice": "1cb2f6ab#3#0",
+      "rt64": "49debe02ea7befcf"
+    },
+    {
+      "source": "gItemNameKeatonMaskENGTex.png",
+      "label": "奇顿面具",
+      "score": 0.00097696,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#55767CF2#3#0_all.dds",
+      "status": "accepted",
+      "rice": "55767cf2#3#0",
+      "rt64": "2c95eab087feea26"
+    },
+    {
+      "source": "gItemNameKokiriSwordENGTex.png",
+      "label": "科奇里之剑",
+      "score": 0.00104641,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#47F0FC8D#3#0_all.dds",
+      "status": "accepted",
+      "rice": "47f0fc8d#3#0",
+      "rt64": "beabd6055d17301f"
+    },
+    {
+      "source": "gItemNameLandTitleDeedENGTex.png",
+      "label": "土地产权证",
+      "score": 0.00099048,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#3B86F724#3#0_all.dds",
+      "status": "accepted",
+      "rice": "3b86f724#3#0",
+      "rt64": "ea150c51648bc398"
+    },
+    {
+      "source": "gItemNameLensOfTruthENGTex.png",
+      "label": "真实之镜",
+      "score": 0.00089798,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#445A5BF7#3#0_all.dds",
+      "status": "accepted",
+      "rice": "445a5bf7#3#0",
+      "rt64": "2f1ab2d52d8f21d0"
+    },
+    {
+      "source": "gItemNameLetterToKafeiENGTex.png",
+      "label": "给卡菲的信",
+      "score": 0.00102743,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#63DC46E7#3#0_all.dds",
+      "status": "accepted",
+      "rice": "63dc46e7#3#0",
+      "rt64": "8e6bf623818ac78c"
+    },
+    {
+      "source": "gItemNameLightArrowENGTex.png",
+      "label": "光之箭",
+      "score": 0.00128179,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#B026009D#3#0_all.dds",
+      "status": "accepted",
+      "rice": "b026009d#3#0",
+      "rt64": "3622c030eb3a2872"
+    },
+    {
+      "source": "gItemNameLullabyIntroENGTex.png",
+      "label": "摇篮曲前奏",
+      "score": 0.00083296,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#7C9D1C88#3#0_all.dds",
+      "status": "accepted",
+      "rice": "7c9d1c88#3#0",
+      "rt64": "ec3265cf109b3c6a"
+    },
+    {
+      "source": "gItemNameMagicalMushroomENGTex.png",
+      "label": "魔法蘑菇",
+      "score": 0.00121687,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#8CA9318B#3#0_all.dds",
+      "status": "accepted",
+      "rice": "8ca9318b#3#0",
+      "rt64": "d40f8002960dde5d"
+    },
+    {
+      "source": "gItemNameMagicBeansENGTex.png",
+      "label": "魔豆",
+      "score": 0.00098341,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#06DE75B1#3#0_all.dds",
+      "status": "accepted",
+      "rice": "06de75b1#3#0",
+      "rt64": "83f4ab559467c599"
+    },
+    {
+      "source": "gItemNameMaskOfScentsENGTex.png",
+      "label": "嗅觉面具",
+      "score": 0.00120023,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#FB33DF68#3#0_all.dds",
+      "status": "accepted",
+      "rice": "fb33df68#3#0",
+      "rt64": "7d2dfd8872484cb6"
+    },
+    {
+      "source": "gItemNameMaskOfTruthENGTex.png",
+      "label": "真实面具",
+      "score": 0.00098388,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#EC130772#3#0_all.dds",
+      "status": "accepted",
+      "rice": "ec130772#3#0",
+      "rt64": "1e2f3eb595bf6772"
+    },
+    {
+      "source": "gItemNameMirrorShieldENGTex.png",
+      "label": "镜盾",
+      "score": 0.00099337,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#85100D56#3#0_all.dds",
+      "status": "accepted",
+      "rice": "85100d56#3#0",
+      "rt64": "ffeab126452fa137"
+    },
+    {
+      "source": "gItemNameMoonsTearENGTex.png",
+      "label": "月之泪",
+      "score": 0.00099089,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#FFEB3BD7#3#0_all.dds",
+      "status": "accepted",
+      "rice": "ffeb3bd7#3#0",
+      "rt64": "9d8a1b3d2f156443"
+    },
+    {
+      "source": "gItemNameMountainTitleDeedENGTex.png",
+      "label": "山地产权证",
+      "score": 0.00122051,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#705ECE47#3#0_all.dds",
+      "status": "accepted",
+      "rice": "705ece47#3#0",
+      "rt64": "729390baa98adc14"
+    },
+    {
+      "source": "gItemNameNewWaveBossaNovaENGTex.png",
+      "label": "潮声波萨诺瓦",
+      "score": 0.00149121,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#81B9F743#3#0_all.dds",
+      "status": "accepted",
+      "rice": "81b9f743#3#0",
+      "rt64": "5b5137a5c46325cc"
+    },
+    {
+      "source": "gItemNameOathToOrderENGTex.png",
+      "label": "誓约号令",
+      "score": 0.00112079,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#87002FC8#3#0_all.dds",
+      "status": "accepted",
+      "rice": "87002fc8#3#0",
+      "rt64": "4ea0b78e6bea6bea"
+    },
+    {
+      "source": "gItemNameOcarinaOfTimeENGTex.png",
+      "label": "时之笛",
+      "score": 0.00112497,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#4A7B05C4#3#0_all.dds",
+      "status": "accepted",
+      "rice": "4a7b05c4#3#0",
+      "rt64": "b11f93bd312752fb"
+    },
+    {
+      "source": "gItemNameOceanTitleDeedENGTex.png",
+      "label": "海洋产权证",
+      "score": 0.00117899,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#DE47E70D#3#0_all.dds",
+      "status": "accepted",
+      "rice": "de47e70d#3#0",
+      "rt64": "1daaec061e7ae75a"
+    },
+    {
+      "source": "gItemNameOdolwasRemainsENGTex.png",
+      "label": "奥多尔瓦的亡骸",
+      "score": 0.00125589,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#A8E2C638#3#0_all.dds",
+      "status": "accepted",
+      "rice": "a8e2c638#3#0",
+      "rt64": "3feaabef50047ea3"
+    },
+    {
+      "source": "gItemNamePendantOfMemoriesENGTex.png",
+      "label": "回忆吊坠",
+      "score": 0.00130948,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#DFA33158#3#0_all.dds",
+      "status": "accepted",
+      "rice": "dfa33158#3#0",
+      "rt64": "0d8f63acb9fe4121"
+    },
+    {
+      "source": "gItemNamePictographBoxENGTex.png",
+      "label": "照相箱",
+      "score": 0.00109664,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#C9C094B0#3#0_all.dds",
+      "status": "accepted",
+      "rice": "c9c094b0#3#0",
+      "rt64": "61ca93377febe75d"
+    },
+    {
+      "source": "gItemNamePieceOfHeartENGTex.png",
+      "label": "心之碎片",
+      "score": 0.00104315,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#8011CA6E#3#0_all.dds",
+      "status": "accepted",
+      "rice": "8011ca6e#3#0",
+      "rt64": "df347d7083b6a873"
+    },
+    {
+      "source": "gItemNamePoeENGTex.png",
+      "label": "妖灵",
+      "score": 0.00055962,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#A4790074#3#0_all.dds",
+      "status": "accepted",
+      "rice": "a4790074#3#0",
+      "rt64": "d926956cf4d024e8"
+    },
+    {
+      "source": "gItemNamePostmansHatENGTex.png",
+      "label": "邮差帽",
+      "score": 0.00097223,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#E9AFFECB#3#0_all.dds",
+      "status": "accepted",
+      "rice": "e9affecb#3#0",
+      "rt64": "86e42f5f935aee68"
+    },
+    {
+      "source": "gItemNamePowderKegENGTex.png",
+      "label": "火药桶",
+      "score": 0.00096971,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#6ADB332D#3#0_all.dds",
+      "status": "accepted",
+      "rice": "6adb332d#3#0",
+      "rt64": "78ddff971cb2f3d0"
+    },
+    {
+      "source": "gItemNameQuiver30ENGTex.png",
+      "label": "箭筒",
+      "score": 0.00134771,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#515AC101#3#0_all.dds",
+      "status": "accepted",
+      "rice": "515ac101#3#0",
+      "rt64": "10691018c1471e4d"
+    },
+    {
+      "source": "gItemNameQuiver40ENGTex.png",
+      "label": "大箭筒",
+      "score": 0.00128044,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#390BBA66#3#0_all.dds",
+      "status": "accepted",
+      "rice": "390bba66#3#0",
+      "rt64": "76d4f69c15ad8224"
+    },
+    {
+      "source": "gItemNameQuiver50ENGTex.png",
+      "label": "超大箭筒",
+      "score": 0.00132456,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#E2EB47EC#3#0_all.dds",
+      "status": "accepted",
+      "rice": "e2eb47ec#3#0",
+      "rt64": "ec7395325842dd65"
+    },
+    {
+      "source": "gItemNameRazorSwordENGTex.png",
+      "label": "神羽之剑",
+      "score": 0.0010471,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#DEF59B58#3#0_all.dds",
+      "status": "accepted",
+      "rice": "def59b58#3#0",
+      "rt64": "ae8c795b6f625951"
+    },
+    {
+      "source": "gItemNameRedPotionENGTex.png",
+      "label": "红色药水",
+      "score": 0.00085202,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#416367A0#3#0_all.dds",
+      "status": "accepted",
+      "rice": "416367a0#3#0",
+      "rt64": "b290e9883ca6e4fb"
+    },
+    {
+      "source": "gItemNameRomanisMaskENGTex.png",
+      "label": "罗曼妮面具",
+      "score": 0.00103157,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#EEC6110A#3#0_all.dds",
+      "status": "accepted",
+      "rice": "eec6110a#3#0",
+      "rt64": "3f144ee1d820c58e"
+    },
+    {
+      "source": "gItemNameRoomKeyENGTex.png",
+      "label": "房间钥匙",
+      "score": 0.00088114,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#F427BA1D#3#0_all.dds",
+      "status": "accepted",
+      "rice": "f427ba1d#3#0",
+      "rt64": "be9d7bd27bbe245a"
+    },
+    {
+      "source": "gItemNameSeaHorseENGTex.png",
+      "label": "海马",
+      "score": 0.00091715,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#229BFCA5#3#0_all.dds",
+      "status": "accepted",
+      "rice": "229bfca5#3#0",
+      "rt64": "f1539bd9b1065ed6"
+    },
+    {
+      "source": "gItemNameSonataOfAwakeningENGTex.png",
+      "label": "觉醒奏鸣曲",
+      "score": 0.00141451,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#6E676D19#3#0_all.dds",
+      "status": "accepted",
+      "rice": "6e676d19#3#0",
+      "rt64": "a6ee6b6c6f98f9e8"
+    },
+    {
+      "source": "gItemNameSongOfHealingENGTex.png",
+      "label": "治愈之歌",
+      "score": 0.00112851,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#487F3C20#3#0_all.dds",
+      "status": "accepted",
+      "rice": "487f3c20#3#0",
+      "rt64": "ae9cf6cf920fe11a"
+    },
+    {
+      "source": "gItemNameSongOfSoaringENGTex.png",
+      "label": "翱翔之歌",
+      "score": 0.00127853,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#C502A615#3#0_all.dds",
+      "status": "accepted",
+      "rice": "c502a615#3#0",
+      "rt64": "4f9342815be22678"
+    },
+    {
+      "source": "gItemNameSongOfStormsENGTex.png",
+      "label": "暴风雨之歌",
+      "score": 0.00122224,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#A1FCCF18#3#0_all.dds",
+      "status": "accepted",
+      "rice": "a1fccf18#3#0",
+      "rt64": "077cbba4969359cc"
+    },
+    {
+      "source": "gItemNameSongOfTimeENGTex.png",
+      "label": "时之歌",
+      "score": 0.00098749,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#5032D637#3#0_all.dds",
+      "status": "accepted",
+      "rice": "5032d637#3#0",
+      "rt64": "d4ccd48f859b24c2"
+    },
+    {
+      "source": "gItemNameSpecialDeliveryToMamaENGTex.png",
+      "label": "给妈妈的特快专递",
+      "score": 0.00144218,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#6B9FF60A#3#0_all.dds",
+      "status": "accepted",
+      "rice": "6b9ff60a#3#0",
+      "rt64": "001bf87acc3c2dec"
+    },
+    {
+      "source": "gItemNameSpringWaterENGTex.png",
+      "label": "泉水",
+      "score": 0.00104681,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#5A23C9B7#3#0_all.dds",
+      "status": "accepted",
+      "rice": "5a23c9b7#3#0",
+      "rt64": "dfc17f78abc24d81"
+    },
+    {
+      "source": "gItemNameStoneMaskENGTex.png",
+      "label": "石头面具",
+      "score": 0.00098587,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#B81D543B#3#0_all.dds",
+      "status": "accepted",
+      "rice": "b81d543b#3#0",
+      "rt64": "a1449e86db5e4b87"
+    },
+    {
+      "source": "gItemNameStrayFairiesENGTex.png",
+      "label": "迷途精灵",
+      "score": 0.00102733,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#374E90D5#3#0_all.dds",
+      "status": "accepted",
+      "rice": "374e90d5#3#0",
+      "rt64": "3d11e932a03e7c03"
+    },
+    {
+      "source": "gItemNameSwampTitleDeedENGTex.png",
+      "label": "沼泽产权证",
+      "score": 0.00120546,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#2B0BB8F7#3#0_all.dds",
+      "status": "accepted",
+      "rice": "2b0bb8f7#3#0",
+      "rt64": "1c226cf2b44e6513"
+    },
+    {
+      "source": "gItemNameTwinmoldsRemainsENGTex.png",
+      "label": "双生莫尔德的亡骸",
+      "score": 0.00122641,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#921AF30A#3#0_all.dds",
+      "status": "accepted",
+      "rice": "921af30a#3#0",
+      "rt64": "ce8ea921b834b605"
+    },
+    {
+      "source": "gItemNameZoraEggENGTex.png",
+      "label": "卓拉蛋",
+      "score": 0.00084404,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#EBF39F2D#3#0_all.dds",
+      "status": "accepted",
+      "rice": "ebf39f2d#3#0",
+      "rt64": "4a1e31e0e031e47e"
+    },
+    {
+      "source": "gItemNameZoraMaskENGTex.png",
+      "label": "卓拉面具",
+      "score": 0.00094814,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#50B91C6B#3#0_all.dds",
+      "status": "accepted",
+      "rice": "50b91c6b#3#0",
+      "rt64": "10834229acba7c9a"
+    }
+  ],
+  "actions": [
+    {
+      "source": "gDoActionAttackENGTex.png",
+      "label": "攻击",
+      "score": 0.0038903,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#E076592A#3#0_all.dds",
+      "status": "accepted",
+      "rice": "e076592a#3#0",
+      "rt64": "0d9af1c661054461"
+    },
+    {
+      "source": "gDoActionCheckENGTex.png",
+      "label": "查看",
+      "score": 0.00378815,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#10F7DA86#3#0_all.dds",
+      "status": "accepted",
+      "rice": "10f7da86#3#0",
+      "rt64": "ef8e70703843f06d"
+    },
+    {
+      "source": "gDoActionClimbENGTex.png",
+      "label": "攀爬",
+      "score": 0.00397442,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#3830E130#3#0_all.dds",
+      "status": "accepted",
+      "rice": "3830e130#3#0",
+      "rt64": "32006da071b83404"
+    },
+    {
+      "source": "gDoActionCurlENGTex.png",
+      "label": "蜷缩",
+      "score": 0.00380311,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#F71E51B2#3#0_all.dds",
+      "status": "accepted",
+      "rice": "f71e51b2#3#0",
+      "rt64": "88a16db7e4fb8e31"
+    },
+    {
+      "source": "gDoActionDanceENGTex.png",
+      "label": "跳舞",
+      "score": 0.00362358,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#4221F1EA#3#0_all.dds",
+      "status": "accepted",
+      "rice": "4221f1ea#3#0",
+      "rt64": "f7d14cd4f947bf00"
+    },
+    {
+      "source": "gDoActionDecideENGTex.png",
+      "label": "确定",
+      "score": 0.0038286,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#7E452212#3#0_all.dds",
+      "status": "accepted",
+      "rice": "7e452212#3#0",
+      "rt64": "f8c1acbb16f20aa5"
+    },
+    {
+      "source": "gDoActionDiveENGTex.png",
+      "label": "下潜",
+      "score": 0.00349832,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#0CB11D70#3#0_all.dds",
+      "status": "accepted",
+      "rice": "0cb11d70#3#0",
+      "rt64": "3e9351c30f20f5cf"
+    },
+    {
+      "source": "gDoActionDownENGTex.png",
+      "label": "落下",
+      "score": 0.00368481,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#1C5EBFA5#3#0_all.dds",
+      "status": "accepted",
+      "rice": "1c5ebfa5#3#0",
+      "rt64": "48571f94e3f88771"
+    },
+    {
+      "source": "gDoActionDropENGTex.png",
+      "label": "放下",
+      "score": 0.00359243,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#289D8AFE#3#0_all.dds",
+      "status": "accepted",
+      "rice": "289d8afe#3#0",
+      "rt64": "dcf5512bf726f06e"
+    },
+    {
+      "source": "gDoActionEnterENGTex.png",
+      "label": "进入",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "",
+      "rt64": "1c3b95407e6d0ef0"
+    },
+    {
+      "source": "gDoActionExplodeENGTex.png",
+      "label": "爆炸",
+      "score": 0.00394073,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#71C21882#3#0_all.dds",
+      "status": "accepted",
+      "rice": "71c21882#3#0",
+      "rt64": "f47f385c1246f137"
+    },
+    {
+      "source": "gDoActionFasterENGTex.png",
+      "label": "加速",
+      "score": 0.00366745,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#6CF82417#3#0_all.dds",
+      "status": "accepted",
+      "rice": "6cf82417#3#0",
+      "rt64": "c81daa99acb7fe61"
+    },
+    {
+      "source": "gDoActionGrabENGTex.png",
+      "label": "抓取",
+      "score": 0.0037057,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#299F7315#3#0_all.dds",
+      "status": "accepted",
+      "rice": "299f7315#3#0",
+      "rt64": "3b97a233fee5162c"
+    },
+    {
+      "source": "gDoActionInfoENGTex.png",
+      "label": "详情",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "0483e651#3#0",
+      "rt64": "12f312f289da6d0f"
+    },
+    {
+      "source": "gDoActionJumpENGTex.png",
+      "label": "跳跃",
+      "score": 0.00400663,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#C8775F44#3#0_all.dds",
+      "status": "accepted",
+      "rice": "c8775f44#3#0",
+      "rt64": "f5a7b67f672e125f"
+    },
+    {
+      "source": "gDoActionMarchENGTex.png",
+      "label": "行进",
+      "score": 0.00397029,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#7E208772#3#0_all.dds",
+      "status": "accepted",
+      "rice": "7e208772#3#0",
+      "rt64": "b37cf3fd99e16cb0"
+    },
+    {
+      "source": "gDoActionNextENGTex.png",
+      "label": "下一页",
+      "score": 0.00355041,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#4A84D056#3#0_all.dds",
+      "status": "accepted",
+      "rice": "4a84d056#3#0",
+      "rt64": "7a839fad1fd5bfba"
+    },
+    {
+      "source": "gDoActionNum1ENGTex.png",
+      "label": "1",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "c9caceb5#3#0",
+      "rt64": "8b8ae30994998dc3"
+    },
+    {
+      "source": "gDoActionNum2ENGTex.png",
+      "label": "2",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "edf6ecbe#3#0",
+      "rt64": "994173a1a0230043"
+    },
+    {
+      "source": "gDoActionNum3ENGTex.png",
+      "label": "3",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "f0ebcc89#3#0",
+      "rt64": "d06cbb5ae212e547"
+    },
+    {
+      "source": "gDoActionNum4ENGTex.png",
+      "label": "4",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "89bf7d4d#3#0",
+      "rt64": "31a5f853a1af8b64"
+    },
+    {
+      "source": "gDoActionNum5ENGTex.png",
+      "label": "5",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "10cf9bc2#3#0",
+      "rt64": "7af260425d58a6fd"
+    },
+    {
+      "source": "gDoActionNum6ENGTex.png",
+      "label": "6",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "2b07b07a#3#0",
+      "rt64": "d56b14642174d052"
+    },
+    {
+      "source": "gDoActionNum7ENGTex.png",
+      "label": "7",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "ecdc9296#3#0",
+      "rt64": "162841fd1ee9ddeb"
+    },
+    {
+      "source": "gDoActionNum8ENGTex.png",
+      "label": "8",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "d0ba8bdb#3#0",
+      "rt64": "4c4aeef3322de388"
+    },
+    {
+      "source": "gDoActionOpenENGTex.png",
+      "label": "打开",
+      "score": 0.00392914,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#E618DC07#3#0_all.dds",
+      "status": "accepted",
+      "rice": "e618dc07#3#0",
+      "rt64": "faba567cc2e9f5c1"
+    },
+    {
+      "source": "gDoActionPoundENGTex.png",
+      "label": "重击",
+      "score": 0.00406383,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#7B63EB37#3#0_all.dds",
+      "status": "accepted",
+      "rice": "7b63eb37#3#0",
+      "rt64": "200a0ad524f0cd8d"
+    },
+    {
+      "source": "gDoActionPunchENGTex.png",
+      "label": "出拳",
+      "score": 0.00415905,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#343AD226#3#0_all.dds",
+      "status": "accepted",
+      "rice": "343ad226#3#0",
+      "rt64": "85b8adc402814414"
+    },
+    {
+      "source": "gDoActionPutAwayENGTex.png",
+      "label": "收起",
+      "score": 0.00420394,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#4795810B#3#0_all.dds",
+      "status": "accepted",
+      "rice": "4795810b#3#0",
+      "rt64": "9733f173df966d31"
+    },
+    {
+      "source": "gDoActionQuitENGTex.png",
+      "label": "退出",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "",
+      "rt64": "9836a8fed0f7e160"
+    },
+    {
+      "source": "gDoActionReelENGTex.png",
+      "label": "收线",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "",
+      "rt64": "44de5cd367eacdd3"
+    },
+    {
+      "source": "gDoActionReturnENGTex.png",
+      "label": "返回",
+      "score": 0.00390021,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#162F945B#3#0_all.dds",
+      "status": "accepted",
+      "rice": "162f945b#3#0",
+      "rt64": "bea826d69aa31eff"
+    },
+    {
+      "source": "gDoActionShootENGTex.png",
+      "label": "射击",
+      "score": 0.00346362,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#06BB7FD0#3#0_all.dds",
+      "status": "accepted",
+      "rice": "06bb7fd0#3#0",
+      "rt64": "0e4f167483b52c27"
+    },
+    {
+      "source": "gDoActionSnapENGTex.png",
+      "label": "拍照",
+      "score": 0.0035199,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#3572A7AB#3#0_all.dds",
+      "status": "accepted",
+      "rice": "3572a7ab#3#0",
+      "rt64": "eb2b7e37a2cc12c3"
+    },
+    {
+      "source": "gDoActionSpeakENGTex.png",
+      "label": "说话",
+      "score": 0.0036407,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#56567465#3#0_all.dds",
+      "status": "accepted",
+      "rice": "56567465#3#0",
+      "rt64": "1e7ac1fbff83a261"
+    },
+    {
+      "source": "gDoActionStopENGTex.png",
+      "label": "停止",
+      "score": 0.00322832,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#3D0CDC40#3#0_all.dds",
+      "status": "accepted",
+      "rice": "3d0cdc40#3#0",
+      "rt64": "1bd282644d9713e7"
+    },
+    {
+      "source": "gDoActionSurfaceENGTex.png",
+      "label": "上浮",
+      "score": 0.00391942,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#CE9AE0A9#3#0_all.dds",
+      "status": "accepted",
+      "rice": "ce9ae0a9#3#0",
+      "rt64": "6154314b39b2b5cd"
+    },
+    {
+      "source": "gDoActionSwimENGTex.png",
+      "label": "游泳",
+      "score": 0.00366346,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#450570A7#3#0_all.dds",
+      "status": "accepted",
+      "rice": "450570a7#3#0",
+      "rt64": "77c3eb283e486dd0"
+    },
+    {
+      "source": "gDoActionThrowENGTex.png",
+      "label": "投掷",
+      "score": 0.00396407,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#C6E7FE19#3#0_all.dds",
+      "status": "accepted",
+      "rice": "c6e7fe19#3#0",
+      "rt64": "14a054739b2f435d"
+    },
+    {
+      "source": "gDoActionWarpENGTex.png",
+      "label": "传送",
+      "score": 0.00372978,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Action Prompts\\ZELDA MAJORA'S MASK#9F9B78F1#3#0_all.dds",
+      "status": "accepted",
+      "rice": "9f9b78f1#3#0",
+      "rt64": "093a87344d7eaded"
+    }
+  ],
+  "pause_menu": [
+    {
+      "source": "gPauseGreatBayTitleENGTex.png",
+      "label": "大海湾神殿",
+      "score": 0.0012217,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Location Titles\\ZELDA MAJORA'S MASK#5A32E505#3#1_all.dds",
+      "status": "accepted",
+      "rice": "5a32e505#3#1",
+      "rt64": "25d5bb234737cdbd"
+    },
+    {
+      "source": "gPauseMap10ENGTex.png",
+      "status": "unsupported_background_texture"
+    },
+    {
+      "source": "gPauseMasks10ENGTex.png",
+      "status": "unsupported_background_texture"
+    },
+    {
+      "source": "gPauseQuestStatus00ENGTex.png",
+      "status": "unsupported_background_texture"
+    },
+    {
+      "source": "gPauseQuestStatus10ENGTex.png",
+      "status": "unsupported_background_texture"
+    },
+    {
+      "source": "gPauseQuestStatus20ENGTex.png",
+      "status": "unsupported_background_texture"
+    },
+    {
+      "source": "gPauseSelectItem00ENGTex.png",
+      "status": "unsupported_background_texture"
+    },
+    {
+      "source": "gPauseSelectItem10ENGTex.png",
+      "status": "unsupported_background_texture"
+    },
+    {
+      "source": "gPauseSelectItem20ENGTex.png",
+      "status": "unsupported_background_texture"
+    },
+    {
+      "source": "gPauseSnowheadTitleENGTex.png",
+      "label": "雪之巅神殿",
+      "score": 0.00120433,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Location Titles\\ZELDA MAJORA'S MASK#6EC5623B#3#1_all.dds",
+      "status": "accepted",
+      "rice": "6ec5623b#3#1",
+      "rt64": "9fe56aadb30e5a8c"
+    },
+    {
+      "source": "gPauseStoneTowerTitleENGTex.png",
+      "label": "石塔神殿",
+      "score": 0.00132519,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Location Titles\\ZELDA MAJORA'S MASK#BAA65604#3#1_all.dds",
+      "status": "accepted",
+      "rice": "baa65604#3#1",
+      "rt64": "542d7c7e740c4e31"
+    },
+    {
+      "source": "gPauseToDecideENGTex.png",
+      "label": "确定",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "",
+      "rt64": "79e02115241ee985"
+    },
+    {
+      "source": "gPauseToEquipENGTex.png",
+      "label": "装备",
+      "score": 0.00113994,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#0EFF3B89#3#0_all.dds",
+      "status": "accepted",
+      "rice": "0eff3b89#3#0",
+      "rt64": "e42ff6084b7cdb24"
+    },
+    {
+      "source": "gPauseToMapENGTex.png",
+      "label": "区域地图",
+      "score": 0.00074538,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#9CE865DF#3#0_all.dds",
+      "status": "accepted",
+      "rice": "9ce865df#3#0",
+      "rt64": "5cb0443ca1e8ffb4"
+    },
+    {
+      "source": "gPauseToMasksENGTex.png",
+      "label": "面具收藏",
+      "score": 0.00087795,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#A8D851A5#3#0_all.dds",
+      "status": "accepted",
+      "rice": "a8d851a5#3#0",
+      "rt64": "fc8336548dd59dbc"
+    },
+    {
+      "source": "gPauseToPlayMelodyENGTex.png",
+      "label": "演奏旋律",
+      "score": 0.00136596,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#0D19236A#3#0_all.dds",
+      "status": "accepted",
+      "rice": "0d19236a#3#0",
+      "rt64": "21e7f66cbbb2e47a"
+    },
+    {
+      "source": "gPauseToQuestStatusENGTex.png",
+      "label": "征途状态",
+      "score": 0.00123252,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#B82E297E#3#0_all.dds",
+      "status": "accepted",
+      "rice": "b82e297e#3#0",
+      "rt64": "da163104bd3e3227"
+    },
+    {
+      "source": "gPauseToSelectItemENGTex.png",
+      "label": "物品选择",
+      "score": 0.00106697,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#473EACFB#3#0_all.dds",
+      "status": "accepted",
+      "rice": "473eacfb#3#0",
+      "rt64": "7369dfe97c03c5c1"
+    },
+    {
+      "source": "gPauseToViewNotebookENGTex.png",
+      "label": "查看笔记",
+      "score": 0.00149251,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Menu Titles\\ZELDA MAJORA'S MASK#D9086B57#3#0_all.dds",
+      "status": "accepted",
+      "rice": "d9086b57#3#0",
+      "rt64": "46f0692e56403b23"
+    },
+    {
+      "source": "gPauseWoodfallTitleENGTex.png",
+      "label": "森林瀑布神殿",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "",
+      "rt64": "72d63ce509a38bf3"
+    }
+  ],
+  "map_names": [
+    {
+      "source": "gMapPointClockTownENGTex.png",
+      "label": "时钟镇",
+      "score": 0.00097016,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Location Titles\\ZELDA MAJORA'S MASK#3071FD84#3#0_all.dds",
+      "status": "accepted",
+      "rice": "3071fd84#3#0",
+      "rt64": "f42aa1904955c3de"
+    },
+    {
+      "source": "gMapPointDekuPalaceENGTex.png",
+      "label": "德库宫殿",
+      "score": 0.00090632,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Location Titles\\ZELDA MAJORA'S MASK#DB2E5568#3#0_all.dds",
+      "status": "accepted",
+      "rice": "db2e5568#3#0",
+      "rt64": "c3f18d23960507b4"
+    },
+    {
+      "source": "gMapPointGoronVillageENGTex.png",
+      "label": "鼓隆村",
+      "score": 0.00106985,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Location Titles\\ZELDA MAJORA'S MASK#7596032D#3#0_all.dds",
+      "status": "accepted",
+      "rice": "7596032d#3#0",
+      "rt64": "a7c311352c0a2cb5"
+    },
+    {
+      "source": "gMapPointGreatBayCoastENGTex.png",
+      "label": "大海湾海岸",
+      "score": 0.00128839,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Location Titles\\ZELDA MAJORA'S MASK#6FF959F5#3#0_all.dds",
+      "status": "accepted",
+      "rice": "6ff959f5#3#0",
+      "rt64": "ce1aadb25bbe0e1b"
+    },
+    {
+      "source": "gMapPointGreatBayENGTex.png",
+      "label": "大海湾",
+      "score": 0.00092163,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Location Titles\\ZELDA MAJORA'S MASK#108E2299#3#0_all.dds",
+      "status": "accepted",
+      "rice": "108e2299#3#0",
+      "rt64": "ff681374e542cd77"
+    },
+    {
+      "source": "gMapPointIkanaCanyonENGTex.png",
+      "label": "伊卡纳峡谷",
+      "score": 0.0009736,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Location Titles\\ZELDA MAJORA'S MASK#F0040205#3#0_all.dds",
+      "status": "accepted",
+      "rice": "f0040205#3#0",
+      "rt64": "8f80cecc85a66286"
+    },
+    {
+      "source": "gMapPointIkanaGraveyardENGTex.png",
+      "label": "伊卡纳墓地",
+      "score": 0.00112913,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Location Titles\\ZELDA MAJORA'S MASK#0C2759AE#3#0_all.dds",
+      "status": "accepted",
+      "rice": "0c2759ae#3#0",
+      "rt64": "c82710b96bcf93d4"
+    },
+    {
+      "source": "gMapPointMilkRoadENGTex.png",
+      "label": "牛奶之路",
+      "score": 0.00078361,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Location Titles\\ZELDA MAJORA'S MASK#F0A6040F#3#0_all.dds",
+      "status": "accepted",
+      "rice": "f0a6040f#3#0",
+      "rt64": "f6168bc8f403c1f5"
+    },
+    {
+      "source": "gMapPointMountainVillageENGTex.png",
+      "label": "山村",
+      "score": 0.00107236,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Location Titles\\ZELDA MAJORA'S MASK#F441A88D#3#0_all.dds",
+      "status": "accepted",
+      "rice": "f441a88d#3#0",
+      "rt64": "cb3bb72a5e169d10"
+    },
+    {
+      "source": "gMapPointRomaniRanchENGTex.png",
+      "label": "罗曼妮牧场",
+      "score": 0.00092276,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Location Titles\\ZELDA MAJORA'S MASK#1E8008AD#3#0_all.dds",
+      "status": "accepted",
+      "rice": "1e8008ad#3#0",
+      "rt64": "24fadc920ff001f9"
+    },
+    {
+      "source": "gMapPointSnowheadENGTex.png",
+      "label": "雪之巅",
+      "score": 0.00088207,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Location Titles\\ZELDA MAJORA'S MASK#47164A68#3#0_all.dds",
+      "status": "accepted",
+      "rice": "47164a68#3#0",
+      "rt64": "6b4d94450ab4a8da"
+    },
+    {
+      "source": "gMapPointSouthernSwampENGTex.png",
+      "label": "南方沼泽",
+      "score": 0.0011782,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Location Titles\\ZELDA MAJORA'S MASK#22D0D0A4#3#0_all.dds",
+      "status": "accepted",
+      "rice": "22d0d0a4#3#0",
+      "rt64": "bdf4705ed3a31a8b"
+    },
+    {
+      "source": "gMapPointStoneTowerENGTex.png",
+      "label": "石塔",
+      "score": 0.0010266,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Location Titles\\ZELDA MAJORA'S MASK#FB59979B#3#0_all.dds",
+      "status": "accepted",
+      "rice": "fb59979b#3#0",
+      "rt64": "b3b82b1cf82b669e"
+    },
+    {
+      "source": "gMapPointWoodfallENGTex.png",
+      "label": "森林瀑布",
+      "score": 0.00082854,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Location Titles\\ZELDA MAJORA'S MASK#83F0B430#3#0_all.dds",
+      "status": "accepted",
+      "rice": "83f0b430#3#0",
+      "rt64": "49318d3326398537"
+    },
+    {
+      "source": "gMapPointZoraCapeENGTex.png",
+      "label": "卓拉海角",
+      "score": 0.00101102,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Location Titles\\ZELDA MAJORA'S MASK#4B0F885C#3#0_all.dds",
+      "status": "accepted",
+      "rice": "4b0f885c#3#0",
+      "rt64": "9ba28317b9da75a1"
+    },
+    {
+      "source": "gMapPointZoraHallENGTex.png",
+      "label": "卓拉大厅",
+      "score": 0.00074594,
+      "matched_dds": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\english-ui\\Nerrel\\UI\\Text\\Location Titles\\ZELDA MAJORA'S MASK#6756EA02#3#0_all.dds",
+      "status": "accepted",
+      "rice": "6756ea02#3#0",
+      "rt64": "3d92afa90de140be"
+    }
+  ],
+  "file_select": [
+    {
+      "source": "gFileSelAreYouSureCopyENGTex.png",
+      "label": "确定复制吗？",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "b7f909e1#3#1",
+      "rt64": "525e7d848fcc5826"
+    },
+    {
+      "source": "gFileSelAreYouSureEraseENGTex.png",
+      "label": "确定删除吗？",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "b7f90af0#3#1",
+      "rt64": "6d5da25f3ad736f6"
+    },
+    {
+      "source": "gFileSelCopyToWhichFileENGTex.png",
+      "label": "复制到哪个位置？",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "bda8d188#3#1",
+      "rt64": "f72d3cd05b8db0f2"
+    },
+    {
+      "source": "gFileSelCopyWhichFileENGTex.png",
+      "label": "复制哪个保存数据？",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "fa7b318a#3#1",
+      "rt64": "a698c4029120fa24"
+    },
+    {
+      "source": "gFileSelDecideCancelENGTex.png",
+      "label": "A-确定  B-取消",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "049c4cfa#3#1",
+      "rt64": "5a35edfa1a6584a1"
+    },
+    {
+      "source": "gFileSelDecideSaveENGTex.png",
+      "label": "A-确定  B-保存",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "20077d68#3#1",
+      "rt64": "eddc5d59545db7db"
+    },
+    {
+      "source": "gFileSelEraseWhichFileENGTex.png",
+      "label": "删除哪个保存数据？",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "55a61e9c#3#1",
+      "rt64": "70315d4b47483b3d"
+    },
+    {
+      "source": "gFileSelFileCopiedENGTex.png",
+      "label": "复制完成",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "0f85772e#3#1",
+      "rt64": "8721b4a502069a9e"
+    },
+    {
+      "source": "gFileSelFileEmptyENGTex.png",
+      "label": "该保存数据为空",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "753402ef#3#1",
+      "rt64": "79f8700d3c6f22fe"
+    },
+    {
+      "source": "gFileSelFileErasedENGTex.png",
+      "label": "删除完成",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "cfd5f3f0#3#1",
+      "rt64": "2c3f196ec883f539"
+    },
+    {
+      "source": "gFileSelFileInUseENGTex.png",
+      "label": "正在使用",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "86b74de8#3#1",
+      "rt64": "661e40306ab9e59f"
+    },
+    {
+      "source": "gFileSelFinalDayENGTex.png",
+      "label": "最终日",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "0dca4039#4#0",
+      "rt64": "74a6270c2563cafa"
+    },
+    {
+      "source": "gFileSelFirstDayENGTex.png",
+      "label": "首日",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "b9dc9042#4#0",
+      "rt64": "c8e9126b194acc58"
+    },
+    {
+      "source": "gFileSelMASKSENGTex.png",
+      "label": "面具：",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "fb4721e7#4#0",
+      "rt64": "708cacd22cbffbf5"
+    },
+    {
+      "source": "gFileSelNameENGTex.png",
+      "label": "输入名字",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "651db6fd#3#1",
+      "rt64": "cd706cb658aa6741"
+    },
+    {
+      "source": "gFileSelNoEmptyFileENGTex.png",
+      "label": "没有空数据",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "33b3bb89#3#1",
+      "rt64": "9ba293479760ed8d"
+    },
+    {
+      "source": "gFileSelNoFileToCopyENGTex.png",
+      "label": "没有可复制的数据",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "cc85308f#3#1",
+      "rt64": "409708fccffe0835"
+    },
+    {
+      "source": "gFileSelNoFileToEraseENGTex.png",
+      "label": "没有可删除的数据",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "3d70a1a9#3#1",
+      "rt64": "280768a32166164a"
+    },
+    {
+      "source": "gFileSelOpenThisFileENGTex.png",
+      "label": "是否读取此数据？",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "283bffa6#3#1",
+      "rt64": "0dd36e162d9c3fa9"
+    },
+    {
+      "source": "gFileSelOptionsENGTex.png",
+      "label": "选项",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "c2718399#3#1",
+      "rt64": "b8f55422fc8dfa68"
+    },
+    {
+      "source": "gFileSelPleaseSelectAFileENGTex.png",
+      "label": "请选择一个保存数据",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "4e864b2f#3#1",
+      "rt64": "bea782dc65f43e13"
+    },
+    {
+      "source": "gFileSelPleaseWaitENGTex.png",
+      "label": "请稍候",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "3a4b7341#3#1",
+      "rt64": "88f2164e0629220c"
+    },
+    {
+      "source": "gFileSelSecondDayENGTex.png",
+      "label": "翌日",
+      "score": 0.0,
+      "matched_dds": null,
+      "mapping": "rom_derived",
+      "status": "accepted",
+      "rice": "68cca12c#4#0",
+      "rt64": "41cbfca5ad91890c"
+    }
+  ],
+  "file_select_buttons": [
+    {
+      "source": "gFileSelCopyButtonENGTex.png",
+      "label": "复制",
+      "status": "accepted",
+      "mapping": "rom_derived",
+      "rice": "35ede436#3#2",
+      "rt64": "b60021a5abfe0c04"
+    },
+    {
+      "source": "gFileSelEraseButtonENGTex.png",
+      "label": "删除",
+      "status": "accepted",
+      "mapping": "rom_derived",
+      "rice": "809511ef#3#2",
+      "rt64": "51f195ecd0459d7c"
+    },
+    {
+      "source": "gFileSelYesButtonENGTex.png",
+      "label": "确定",
+      "status": "accepted",
+      "mapping": "rom_derived",
+      "rice": "0e305e28#3#2",
+      "rt64": "ab7be87d9ba2a22f"
+    },
+    {
+      "source": "gFileSelQuitButtonENGTex.png",
+      "label": "退出",
+      "status": "accepted",
+      "mapping": "rom_derived",
+      "rice": "b42b6a9d#3#2",
+      "rt64": "d301f60e2b7afaca"
+    },
+    {
+      "source": "gFileSelFile1ButtonENGTex.png",
+      "label": "保存数据1",
+      "status": "accepted",
+      "mapping": "rom_derived",
+      "rice": "259dab31#3#2",
+      "rt64": "e3c11d70d29a39b8"
+    },
+    {
+      "source": "gFileSelFile2ButtonENGTex.png",
+      "label": "保存数据2",
+      "status": "accepted",
+      "mapping": "rom_derived",
+      "rice": "ccd002e7#3#2",
+      "rt64": "4c66fc548d665de5"
+    }
+  ],
+  "name_entry_buttons": [
+    {
+      "source": "gFileSelBackspaceButtonTex.png",
+      "label": "返回",
+      "status": "accepted",
+      "mapping": "rom_derived",
+      "rice": "",
+      "rt64": "a36758b017ff48f0"
+    },
+    {
+      "source": "gFileSelENDButtonENGTex.png",
+      "label": "完成（文字由 NRM 绘制）",
+      "status": "accepted",
+      "mapping": "rom_derived",
+      "rice": "",
+      "rt64": "20db8a3d3aea9102"
+    }
+  ],
+  "recomp_buttons": [
+    {
+      "source": "F:\\Code\\prj\\Zelda64Recomp-1.2.2\\CNmod\\texture-work\\rewind.png",
+      "label": "时光回溯",
+      "status": "accepted",
+      "mapping": "runtime_binary_derived",
+      "rice": "",
+      "rt64": "155cf5662c9d5b72"
+    }
+  ],
+  "zoom_text": [
+    {
+      "source": "Recomp/Mods/Map Overhaul/zoomText.dds",
+      "label": "缩放 / 查看",
+      "status": "accepted",
+      "mapping": "english_pack_key",
+      "rice": "",
+      "rt64": "6aecdfd90812480f"
+    }
+  ],
+  "title_credit": [
+    {
+      "source": "NRM embedded title credit IA8 texture",
+      "label": "© 2026 月陨中文译本 | SilntRavn",
+      "status": "accepted",
+      "mapping": "mod_embedded_texture",
+      "rice": "",
+      "rt64": "943abe9da2e3c94f"
+    }
+  ],
+  "nes_font_digits": [
+    {
+      "source": "gMsgChar30Digit0Tex.png",
+      "label": "0",
+      "status": "accepted",
+      "mapping": "rom_derived",
+      "rice": "67f6987f#4#0",
+      "rt64": "33f335e60b09be2a"
+    },
+    {
+      "source": "gMsgChar31Digit1Tex.png",
+      "label": "1",
+      "status": "accepted",
+      "mapping": "rom_derived",
+      "rice": "c87d3ef6#4#0",
+      "rt64": "a2fad790a523022f"
+    },
+    {
+      "source": "gMsgChar32Digit2Tex.png",
+      "label": "2",
+      "status": "accepted",
+      "mapping": "rom_derived",
+      "rice": "5d0f7404#4#0",
+      "rt64": "043e87fc135b8d9b"
+    },
+    {
+      "source": "gMsgChar33Digit3Tex.png",
+      "label": "3",
+      "status": "accepted",
+      "mapping": "rom_derived",
+      "rice": "9885fbc3#4#0",
+      "rt64": "d4a08206f26e9997"
+    },
+    {
+      "source": "gMsgChar34Digit4Tex.png",
+      "label": "4",
+      "status": "accepted",
+      "mapping": "rom_derived",
+      "rice": "cb502b4c#4#0",
+      "rt64": "36b3cd148a149f6e"
+    },
+    {
+      "source": "gMsgChar35Digit5Tex.png",
+      "label": "5",
+      "status": "accepted",
+      "mapping": "rom_derived",
+      "rice": "a6376f9b#4#0",
+      "rt64": "b7031b87ac1f01dc"
+    },
+    {
+      "source": "gMsgChar36Digit6Tex.png",
+      "label": "6",
+      "status": "accepted",
+      "mapping": "rom_derived",
+      "rice": "f427c44f#4#0",
+      "rt64": "6859fcc337cf1360"
+    },
+    {
+      "source": "gMsgChar37Digit7Tex.png",
+      "label": "7",
+      "status": "accepted",
+      "mapping": "rom_derived",
+      "rice": "a5c016d2#4#0",
+      "rt64": "70c5dcec62eb7ed4"
+    },
+    {
+      "source": "gMsgChar38Digit8Tex.png",
+      "label": "8",
+      "status": "accepted",
+      "mapping": "rom_derived",
+      "rice": "7147a669#4#0",
+      "rt64": "8bdb95b1156041ab"
+    },
+    {
+      "source": "gMsgChar39Digit9Tex.png",
+      "label": "9",
+      "status": "accepted",
+      "mapping": "rom_derived",
+      "rice": "1d1f3365#4#0",
+      "rt64": "4a11d4332788109f"
+    }
+  ],
+  "hud_counter_digits": [
+    {
+      "source": "gCounterDigit0Tex.png",
+      "label": "0",
+      "status": "accepted",
+      "mapping": "nrm_native_counter_patch",
+      "rice": "",
+      "rt64": "842beab8497d7565"
+    },
+    {
+      "source": "gCounterDigit1Tex.png",
+      "label": "1",
+      "status": "accepted",
+      "mapping": "nrm_native_counter_patch",
+      "rice": "",
+      "rt64": "472184a8054b26a2"
+    },
+    {
+      "source": "gCounterDigit2Tex.png",
+      "label": "2",
+      "status": "accepted",
+      "mapping": "nrm_native_counter_patch",
+      "rice": "",
+      "rt64": "1664d989aef54eb3"
+    },
+    {
+      "source": "gCounterDigit3Tex.png",
+      "label": "3",
+      "status": "accepted",
+      "mapping": "nrm_native_counter_patch",
+      "rice": "",
+      "rt64": "0b8a02b3777bb962"
+    },
+    {
+      "source": "gCounterDigit4Tex.png",
+      "label": "4",
+      "status": "accepted",
+      "mapping": "nrm_native_counter_patch",
+      "rice": "",
+      "rt64": "90dd16371a5dcee0"
+    },
+    {
+      "source": "gCounterDigit5Tex.png",
+      "label": "5",
+      "status": "accepted",
+      "mapping": "nrm_native_counter_patch",
+      "rice": "",
+      "rt64": "ec2a93c94457836f"
+    },
+    {
+      "source": "gCounterDigit6Tex.png",
+      "label": "6",
+      "status": "accepted",
+      "mapping": "nrm_native_counter_patch",
+      "rice": "",
+      "rt64": "94ef8b8c1504e399"
+    },
+    {
+      "source": "gCounterDigit7Tex.png",
+      "label": "7",
+      "status": "accepted",
+      "mapping": "nrm_native_counter_patch",
+      "rice": "",
+      "rt64": "7a0a5bfff184d8b1"
+    },
+    {
+      "source": "gCounterDigit8Tex.png",
+      "label": "8",
+      "status": "accepted",
+      "mapping": "nrm_native_counter_patch",
+      "rice": "",
+      "rt64": "df9d79a7347d86d1"
+    },
+    {
+      "source": "gCounterDigit9Tex.png",
+      "label": "9",
+      "status": "accepted",
+      "mapping": "nrm_native_counter_patch",
+      "rice": "",
+      "rt64": "bade19f8d2f9a792"
+    }
+  ],
+  "three_day_clock": [
+    {
+      "source": "runtime_native_clock_day",
+      "label": "首日",
+      "status": "accepted",
+      "rice": "",
+      "rt64": "a2634a2fda4ee40d"
+    },
+    {
+      "source": "runtime_native_clock_day",
+      "label": "翌日",
+      "status": "accepted",
+      "rice": "",
+      "rt64": "7b9bf4a7d4389c6c"
+    },
+    {
+      "source": "runtime_native_clock_day",
+      "label": "最终日",
+      "status": "accepted",
+      "rice": "",
+      "rt64": "6fa58f70c043c7c3"
+    }
+  ],
+  "bombers_notebook": [
+    {
+      "source": "FirstDay",
+      "label": "首日",
+      "status": "accepted",
+      "mapping": "schedule_static",
+      "rice": "b3d42ea3#3#1",
+      "rt64": "ec8c2c95a59ba7cc"
+    },
+    {
+      "source": "SecondDay",
+      "label": "翌日",
+      "status": "accepted",
+      "mapping": "schedule_static",
+      "rice": "f9f27fcb#3#1",
+      "rt64": "afdf242708cefa62"
+    },
+    {
+      "source": "FinalDay",
+      "label": "最终日",
+      "status": "accepted",
+      "mapping": "schedule_static",
+      "rice": "dba490d5#3#1",
+      "rt64": "2a9a3a5518389f41"
+    },
+    {
+      "source": "TimeOfDay",
+      "label": "日程表",
+      "status": "accepted",
+      "mapping": "schedule_static",
+      "rice": "3761b98d#4#0",
+      "rt64": "bb4c92f43480e995"
+    },
+    {
+      "source": "0",
+      "label": "0",
+      "status": "accepted",
+      "mapping": "schedule_static",
+      "rice": "7f016e68#4#0",
+      "rt64": "2bd4037e57e8cbe9"
+    },
+    {
+      "source": "1",
+      "label": "1",
+      "status": "accepted",
+      "mapping": "schedule_static",
+      "rice": "e521357f#4#0",
+      "rt64": "a85ce3b5d0d8772b"
+    },
+    {
+      "source": "2",
+      "label": "2",
+      "status": "accepted",
+      "mapping": "schedule_static",
+      "rice": "0d2d018d#4#0",
+      "rt64": "fd06a03662007047"
+    },
+    {
+      "source": "3",
+      "label": "3",
+      "status": "accepted",
+      "mapping": "schedule_static",
+      "rice": "2231bde6#4#0",
+      "rt64": "bf0f4b15f5b8d2df"
+    },
+    {
+      "source": "4",
+      "label": "4",
+      "status": "accepted",
+      "mapping": "schedule_static",
+      "rice": "6ff90e34#4#0",
+      "rt64": "2d9e549825732460"
+    },
+    {
+      "source": "5",
+      "label": "5",
+      "status": "accepted",
+      "mapping": "schedule_static",
+      "rice": "a5924f50#4#0",
+      "rt64": "0991dc0a3faa2442"
+    },
+    {
+      "source": "6",
+      "label": "6",
+      "status": "accepted",
+      "mapping": "schedule_static",
+      "rice": "6f1b87dc#4#0",
+      "rt64": "ed9dc82dcebe0ce9"
+    },
+    {
+      "source": "7",
+      "label": "7",
+      "status": "accepted",
+      "mapping": "schedule_static",
+      "rice": "6b414b4a#4#0",
+      "rt64": "b24b4e76f8618349"
+    },
+    {
+      "source": "8",
+      "label": "8",
+      "status": "accepted",
+      "mapping": "schedule_static",
+      "rice": "56bcd6fc#4#0",
+      "rt64": "b23df2c7e97b5123"
+    },
+    {
+      "source": "9",
+      "label": "9",
+      "status": "accepted",
+      "mapping": "schedule_static",
+      "rice": "fdfa8860#4#0",
+      "rt64": "b16f9a5257c0bc29"
+    },
+    {
+      "source": "Colon",
+      "label": "Colon",
+      "status": "accepted",
+      "mapping": "schedule_static",
+      "rice": "95015f8f#4#0",
+      "rt64": "4a8792e6f759b887"
+    }
+  ],
+  "boss_titles": [
+    {
+      "source": "objects/object_boss01/gOdolwaTitleCardTex.png",
+      "label": "密林假面战士 / 奥多尔瓦",
+      "status": "accepted",
+      "mapping": "rom_derived_boss_title",
+      "rice": "",
+      "rt64": "f627028e90f9410d"
+    },
+    {
+      "source": "objects/object_boss01/gOdolwaTitleCardTex.png",
+      "label": "密林假面战士 / 奥多尔瓦",
+      "status": "accepted",
+      "mapping": "mm_reloaded_boss_title_segment",
+      "rice": "2b4b28d4#3#1",
+      "rt64": "d5091466670005d8"
+    },
+    {
+      "source": "objects/object_boss01/gOdolwaTitleCardTex.png",
+      "label": "密林假面战士 / 奥多尔瓦",
+      "status": "accepted",
+      "mapping": "mm_reloaded_boss_title_segment",
+      "rice": "6dfec6ff#3#1",
+      "rt64": "0be4f7b25885c1ad"
+    },
+    {
+      "source": "objects/object_boss_hakugin/gGohtTitleCardTex.png",
+      "label": "假面机械兽 / 戈特",
+      "status": "accepted",
+      "mapping": "rom_derived_boss_title",
+      "rice": "",
+      "rt64": "7d1623cf16945d86"
+    },
+    {
+      "source": "objects/object_boss_hakugin/gGohtTitleCardTex.png",
+      "label": "假面机械兽 / 戈特",
+      "status": "accepted",
+      "mapping": "mm_reloaded_boss_title_segment",
+      "rice": "a7ae1aae#3#1",
+      "rt64": "d6ca2d64a481641f"
+    },
+    {
+      "source": "objects/object_boss_hakugin/gGohtTitleCardTex.png",
+      "label": "假面机械兽 / 戈特",
+      "status": "accepted",
+      "mapping": "mm_reloaded_boss_title_segment",
+      "rice": "f327b993#3#1",
+      "rt64": "4642b60c7ab8ef8f"
+    },
+    {
+      "source": "objects/object_boss03/gGyorgTitleCardTex.png",
+      "label": "巨大假面鱼 / 乔尔格",
+      "status": "accepted",
+      "mapping": "rom_derived_boss_title",
+      "rice": "",
+      "rt64": "c47eb1a8c03d9851"
+    },
+    {
+      "source": "objects/object_boss03/gGyorgTitleCardTex.png",
+      "label": "巨大假面鱼 / 乔尔格",
+      "status": "accepted",
+      "mapping": "mm_reloaded_boss_title_segment",
+      "rice": "a4afc8cb#3#1",
+      "rt64": "d724c95820ca255f"
+    },
+    {
+      "source": "objects/object_boss03/gGyorgTitleCardTex.png",
+      "label": "巨大假面鱼 / 乔尔格",
+      "status": "accepted",
+      "mapping": "mm_reloaded_boss_title_segment",
+      "rice": "a60e1192#3#1",
+      "rt64": "9d19d754e73251ba"
+    },
+    {
+      "source": "objects/object_boss02/gTwinmoldTitleCardTex.png",
+      "label": "巨大假面虫 / 双生莫尔德",
+      "status": "accepted",
+      "mapping": "rom_derived_boss_title",
+      "rice": "",
+      "rt64": "614fee8812393bca"
+    },
+    {
+      "source": "objects/object_boss02/gTwinmoldTitleCardTex.png",
+      "label": "巨大假面虫 / 双生莫尔德",
+      "status": "accepted",
+      "mapping": "mm_reloaded_boss_title_segment",
+      "rice": "dc432adb#3#1",
+      "rt64": "cb4803e83190bfc5"
+    },
+    {
+      "source": "objects/object_boss02/gTwinmoldTitleCardTex.png",
+      "label": "巨大假面虫 / 双生莫尔德",
+      "status": "accepted",
+      "mapping": "mm_reloaded_boss_title_segment",
+      "rice": "6461209a#3#1",
+      "rt64": "690867c66eb92e82"
+    },
+    {
+      "source": "objects/object_boss07/gMajorasMaskTitleCardTex.png",
+      "label": " / 魔吉拉的面具",
+      "status": "accepted",
+      "mapping": "rom_derived_boss_title",
+      "rice": "",
+      "rt64": "667101c1e3e04c70"
+    },
+    {
+      "source": "objects/object_boss07/gMajorasMaskTitleCardTex.png",
+      "label": " / 魔吉拉的面具",
+      "status": "accepted",
+      "mapping": "mm_reloaded_boss_title_segment",
+      "rice": "3263e6f7#3#1",
+      "rt64": "f3c10ffbba78b3c0"
+    },
+    {
+      "source": "objects/object_boss07/gMajorasMaskTitleCardTex.png",
+      "label": " / 魔吉拉的面具",
+      "status": "accepted",
+      "mapping": "mm_reloaded_boss_title_segment",
+      "rice": "9320ff60#3#1",
+      "rt64": "f0a267a2cc20a9b9"
+    },
+    {
+      "source": "objects/object_boss07/gMajorasIncarnationTitleCardTex.png",
+      "label": " / 魔吉拉的化身",
+      "status": "accepted",
+      "mapping": "rom_derived_boss_title",
+      "rice": "",
+      "rt64": "aeab6032ce2ef285"
+    },
+    {
+      "source": "objects/object_boss07/gMajorasIncarnationTitleCardTex.png",
+      "label": " / 魔吉拉的化身",
+      "status": "accepted",
+      "mapping": "mm_reloaded_boss_title_segment",
+      "rice": "4b90fa71#3#1",
+      "rt64": "fdca7e378db8567b"
+    },
+    {
+      "source": "objects/object_boss07/gMajorasIncarnationTitleCardTex.png",
+      "label": " / 魔吉拉的化身",
+      "status": "accepted",
+      "mapping": "mm_reloaded_boss_title_segment",
+      "rice": "998a0fad#3#1",
+      "rt64": "2401ef0c58b3b67d"
+    },
+    {
+      "source": "objects/object_boss07/gMajorasWrathTitleCardTex.png",
+      "label": " / 魔吉拉的魔人",
+      "status": "accepted",
+      "mapping": "rom_derived_boss_title",
+      "rice": "",
+      "rt64": "51834a790054271c"
+    },
+    {
+      "source": "objects/object_boss07/gMajorasWrathTitleCardTex.png",
+      "label": " / 魔吉拉的魔人",
+      "status": "accepted",
+      "mapping": "mm_reloaded_boss_title_segment",
+      "rice": "907ffc87#3#1",
+      "rt64": "ce8bb67e1078c998"
+    },
+    {
+      "source": "objects/object_boss07/gMajorasWrathTitleCardTex.png",
+      "label": " / 魔吉拉的魔人",
+      "status": "accepted",
+      "mapping": "mm_reloaded_boss_title_segment",
+      "rice": "9a4e14df#3#1",
+      "rt64": "4aa4961fe1aa5b76"
+    }
+  ],
+  "tatl_c_up": [
+    {
+      "source": "tatl.png",
+      "label": "精灵图标",
+      "status": "accepted",
+      "mapping": "english_pack_verified",
+      "rice": "e371b52e#3#0",
+      "rt64": "91953923267c6078"
+    }
+  ],
+  "composite_pause_titles": [
+    {
+      "source": "gPauseMap10ENGTex.png",
+      "label": "地图",
+      "status": "accepted",
+      "mapping": "rom_derived_composite",
+      "rice": "68cf5549#3#1",
+      "rt64": "1ad77eac477f6505"
+    },
+    {
+      "source": "gPauseMap10ENGTex.png",
+      "label": "地图",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "d4fa930c#3#1",
+      "rt64": "3331b06be5d95bf8"
+    },
+    {
+      "source": "gPauseMap10ENGTex.png",
+      "label": "地图",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "260f1508#3#1",
+      "rt64": "03b94c7ce37cfad0"
+    },
+    {
+      "source": "gPauseMap10ENGTex.png",
+      "label": "地图",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "29ca0ba7#3#1",
+      "rt64": "3e0ea439910e3126"
+    },
+    {
+      "source": "gPauseMap10ENGTex.png",
+      "label": "地图",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "da173d0b#3#1",
+      "rt64": "60c712c065eb9592"
+    },
+    {
+      "source": "gPauseMap10ENGTex.png",
+      "label": "地图",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "dbe82f9e#3#1",
+      "rt64": "a8c4c4385f0ab42c"
+    },
+    {
+      "source": "gPauseMap10ENGTex.png",
+      "label": "地图",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "427bd915#3#1",
+      "rt64": "4c20e232154fa64f"
+    },
+    {
+      "source": "gPauseMasks10ENGTex.png",
+      "label": "面具",
+      "status": "accepted",
+      "mapping": "rom_derived_composite",
+      "rice": "0fae2dd0#3#1",
+      "rt64": "9b9a0557826c5230"
+    },
+    {
+      "source": "gPauseMasks10ENGTex.png",
+      "label": "面具",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "9ad14e25#3#1",
+      "rt64": "4ee5a6f57be914d6"
+    },
+    {
+      "source": "gPauseMasks10ENGTex.png",
+      "label": "面具",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "183bbb6a#3#1",
+      "rt64": "03e0ded19a1000d3"
+    },
+    {
+      "source": "gPauseMasks10ENGTex.png",
+      "label": "面具",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "d47b0a6e#3#1",
+      "rt64": "7b2d3056ff8509b6"
+    },
+    {
+      "source": "gPauseMasks10ENGTex.png",
+      "label": "面具",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "edebdb66#3#1",
+      "rt64": "ea7164d109e7f559"
+    },
+    {
+      "source": "gPauseMasks10ENGTex.png",
+      "label": "面具",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "da4c9e34#3#1",
+      "rt64": "4b3f1b04cf84bf8c"
+    },
+    {
+      "source": "gPauseMasks10ENGTex.png",
+      "label": "面具",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "d0749372#3#1",
+      "rt64": "cef75edaae007883"
+    },
+    {
+      "source": "gPauseQuestStatus00ENGTex.png",
+      "label": "状态",
+      "status": "accepted",
+      "mapping": "rom_derived_composite",
+      "rice": "8dd07908#3#1",
+      "rt64": "c45a7cdaf980810e"
+    },
+    {
+      "source": "gPauseQuestStatus00ENGTex.png",
+      "label": "状态",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "a9c06827#3#1",
+      "rt64": "a9688cbc7947dd97"
+    },
+    {
+      "source": "gPauseQuestStatus00ENGTex.png",
+      "label": "状态",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "f1a3f3fd#3#1",
+      "rt64": "d65abaf9b7b8f400"
+    },
+    {
+      "source": "gPauseQuestStatus00ENGTex.png",
+      "label": "状态",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "048fdaff#3#1",
+      "rt64": "8515172b0dc933e5"
+    },
+    {
+      "source": "gPauseQuestStatus00ENGTex.png",
+      "label": "状态",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "de1851cd#3#1",
+      "rt64": "0c16fe4a5dad0063"
+    },
+    {
+      "source": "gPauseQuestStatus00ENGTex.png",
+      "label": "状态",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "e1aa7218#3#1",
+      "rt64": "1016a7fbd297dc48"
+    },
+    {
+      "source": "gPauseQuestStatus00ENGTex.png",
+      "label": "状态",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "7bc016da#3#1",
+      "rt64": "ac8575f2deedf086"
+    },
+    {
+      "source": "gPauseQuestStatus10ENGTex.png",
+      "label": "状态",
+      "status": "accepted",
+      "mapping": "rom_derived_composite",
+      "rice": "bb3979ef#3#1",
+      "rt64": "08f1c5cbc3158c11"
+    },
+    {
+      "source": "gPauseQuestStatus10ENGTex.png",
+      "label": "状态",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "93a186a2#3#1",
+      "rt64": "415e3d8019af3afe"
+    },
+    {
+      "source": "gPauseQuestStatus10ENGTex.png",
+      "label": "状态",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "8ebb9508#3#1",
+      "rt64": "16665b935c1e88bf"
+    },
+    {
+      "source": "gPauseQuestStatus10ENGTex.png",
+      "label": "状态",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "e22fb36e#3#1",
+      "rt64": "0b3fcddd1b18bd05"
+    },
+    {
+      "source": "gPauseQuestStatus10ENGTex.png",
+      "label": "状态",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "4ad5888d#3#1",
+      "rt64": "69ccc94ccd5d473d"
+    },
+    {
+      "source": "gPauseQuestStatus10ENGTex.png",
+      "label": "状态",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "230b5ce3#3#1",
+      "rt64": "68c6b81866c2153b"
+    },
+    {
+      "source": "gPauseQuestStatus10ENGTex.png",
+      "label": "状态",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "42083a05#3#1",
+      "rt64": "3545d4025f7ca934"
+    },
+    {
+      "source": "gPauseQuestStatus10ENGTex.png",
+      "label": "状态",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "719b3d17#3#1",
+      "rt64": "c790cc45ba93cdc6"
+    },
+    {
+      "source": "gPauseQuestStatus20ENGTex.png",
+      "label": "状态",
+      "status": "accepted",
+      "mapping": "rom_derived_composite",
+      "rice": "e3756e08#3#1",
+      "rt64": "bac04b02df7b073d"
+    },
+    {
+      "source": "gPauseQuestStatus20ENGTex.png",
+      "label": "状态",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "f26aac88#3#1",
+      "rt64": "e93d3a60d5d5bf99"
+    },
+    {
+      "source": "gPauseQuestStatus20ENGTex.png",
+      "label": "状态",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "f20db551#3#1",
+      "rt64": "c8cc10d10b4705f9"
+    },
+    {
+      "source": "gPauseQuestStatus20ENGTex.png",
+      "label": "状态",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "dd149a83#3#1",
+      "rt64": "4dc6d2d0ed5d197e"
+    },
+    {
+      "source": "gPauseQuestStatus20ENGTex.png",
+      "label": "状态",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "2ade9189#3#1",
+      "rt64": "a3f4256c95690e21"
+    },
+    {
+      "source": "gPauseQuestStatus20ENGTex.png",
+      "label": "状态",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "35b1ac9e#3#1",
+      "rt64": "5fc5591481bece0b"
+    },
+    {
+      "source": "gPauseQuestStatus20ENGTex.png",
+      "label": "状态",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "40ca0182#3#1",
+      "rt64": "72177d5f9c9ca6a0"
+    },
+    {
+      "source": "gPauseSelectItem00ENGTex.png",
+      "label": "物品",
+      "status": "accepted",
+      "mapping": "rom_derived_composite",
+      "rice": "a4829ddb#3#1",
+      "rt64": "e961ec1ac291d7ac"
+    },
+    {
+      "source": "gPauseSelectItem00ENGTex.png",
+      "label": "物品",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "eba85eee#3#1",
+      "rt64": "3843bce571d574b7"
+    },
+    {
+      "source": "gPauseSelectItem00ENGTex.png",
+      "label": "物品",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "234616d1#3#1",
+      "rt64": "141613dd251af7e7"
+    },
+    {
+      "source": "gPauseSelectItem00ENGTex.png",
+      "label": "物品",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "1e6421a1#3#1",
+      "rt64": "a7a4df51613b2cb4"
+    },
+    {
+      "source": "gPauseSelectItem00ENGTex.png",
+      "label": "物品",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "72bcc44f#3#1",
+      "rt64": "dc9f23139a0575fa"
+    },
+    {
+      "source": "gPauseSelectItem10ENGTex.png",
+      "label": "物品",
+      "status": "accepted",
+      "mapping": "rom_derived_composite",
+      "rice": "1686d3e8#3#1",
+      "rt64": "2875cceb5a3251f5"
+    },
+    {
+      "source": "gPauseSelectItem10ENGTex.png",
+      "label": "物品",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "e7d24120#3#1",
+      "rt64": "bec3f1791402917f"
+    },
+    {
+      "source": "gPauseSelectItem10ENGTex.png",
+      "label": "物品",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "07c26eac#3#1",
+      "rt64": "076b7522b5350507"
+    },
+    {
+      "source": "gPauseSelectItem10ENGTex.png",
+      "label": "物品",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "4821c931#3#1",
+      "rt64": "a68a06b199fd8895"
+    },
+    {
+      "source": "gPauseSelectItem10ENGTex.png",
+      "label": "物品",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "268643f9#3#1",
+      "rt64": "85e2be5ea5e5d367"
+    },
+    {
+      "source": "gPauseSelectItem10ENGTex.png",
+      "label": "物品",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "9343762b#3#1",
+      "rt64": "274410da2b798b7b"
+    },
+    {
+      "source": "gPauseSelectItem10ENGTex.png",
+      "label": "物品",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "456e8df3#3#1",
+      "rt64": "8cfefa43d00ed901"
+    },
+    {
+      "source": "gPauseSelectItem10ENGTex.png",
+      "label": "物品",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "b99083a2#3#1",
+      "rt64": "41d86438ae0b52f0"
+    },
+    {
+      "source": "gPauseSelectItem20ENGTex.png",
+      "label": "物品",
+      "status": "accepted",
+      "mapping": "rom_derived_composite",
+      "rice": "8a77f172#3#1",
+      "rt64": "1e136b301236c6f4"
+    },
+    {
+      "source": "gPauseSelectItem20ENGTex.png",
+      "label": "物品",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "7c1a3878#3#1",
+      "rt64": "b9c20e5aef7aa58f"
+    },
+    {
+      "source": "gPauseSelectItem20ENGTex.png",
+      "label": "物品",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "3e44acd9#3#1",
+      "rt64": "0db97e0b16cac1d7"
+    },
+    {
+      "source": "gPauseSelectItem20ENGTex.png",
+      "label": "物品",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "78a12a4f#3#1",
+      "rt64": "76121a7b55218ce5"
+    },
+    {
+      "source": "gPauseSelectItem20ENGTex.png",
+      "label": "物品",
+      "status": "accepted",
+      "mapping": "mm_reloaded_language_alias",
+      "rice": "8c0bb457#3#1",
+      "rt64": "88651ac66bfd6f9c"
+    }
+  ],
+  "recomp_pause_titles": [
+    {
+      "source": "Map/01.dds",
+      "label": "区  域  地  图",
+      "status": "accepted",
+      "mapping": "mm_reloaded_recomp_pause_slice",
+      "rice": "",
+      "rt64": "8b17dabd5ffaed27"
+    },
+    {
+      "source": "Map/02.dds",
+      "label": "区  域  地  图",
+      "status": "accepted",
+      "mapping": "mm_reloaded_recomp_pause_slice",
+      "rice": "",
+      "rt64": "c579eb310de0277d"
+    },
+    {
+      "source": "Quest Status/01.dds",
+      "label": "征  途  状  态",
+      "status": "accepted",
+      "mapping": "mm_reloaded_recomp_pause_slice",
+      "rice": "",
+      "rt64": "3c3af6b0e3b4e304"
+    },
+    {
+      "source": "Quest Status/02.dds",
+      "label": "征  途  状  态",
+      "status": "accepted",
+      "mapping": "mm_reloaded_recomp_pause_slice",
+      "rice": "",
+      "rt64": "3a0fd75124f69295"
+    },
+    {
+      "source": "Masks/01.dds",
+      "label": "面  具  收  藏",
+      "status": "accepted",
+      "mapping": "mm_reloaded_recomp_pause_slice",
+      "rice": "",
+      "rt64": "9154807842be7fc6"
+    },
+    {
+      "source": "Masks/02.dds",
+      "label": "面  具  收  藏",
+      "status": "accepted",
+      "mapping": "mm_reloaded_recomp_pause_slice",
+      "rice": "",
+      "rt64": "db30876560ca607b"
+    },
+    {
+      "source": "Select Item/01.dds",
+      "label": "物  品  选  择",
+      "status": "accepted",
+      "mapping": "mm_reloaded_recomp_pause_slice",
+      "rice": "",
+      "rt64": "8e4cc1827796ed63"
+    },
+    {
+      "source": "Select Item/02.dds",
+      "label": "物  品  选  择",
+      "status": "accepted",
+      "mapping": "mm_reloaded_recomp_pause_slice",
+      "rice": "",
+      "rt64": "ca0e0ecb7446b99b"
+    }
+  ],
+  "day_telop": [
+    {
+      "source": "Day1",
+      "part": 0,
+      "label": "首日破晓",
+      "status": "accepted",
+      "mapping": "english_pack_verified",
+      "rice": "1ff5d41a#4#0",
+      "rt64": "ea44864f9d7acaa1"
+    },
+    {
+      "source": "Day1",
+      "part": 1,
+      "label": "首日破晓",
+      "status": "accepted",
+      "mapping": "english_pack_verified",
+      "rice": "de497747#4#0",
+      "rt64": "2f83d1994c14f5f9"
+    },
+    {
+      "source": "Day2",
+      "part": 0,
+      "label": "翌日破晓",
+      "status": "accepted",
+      "mapping": "english_pack_verified",
+      "rice": "a3c7f242#4#0",
+      "rt64": "de96a39e0694ff64"
+    },
+    {
+      "source": "Day2",
+      "part": 1,
+      "label": "翌日破晓",
+      "status": "accepted",
+      "mapping": "english_pack_verified",
+      "rice": "8665918f#4#0",
+      "rt64": "78e6983380c7a549"
+    },
+    {
+      "source": "Day3",
+      "part": 0,
+      "label": "最终日破晓",
+      "status": "accepted",
+      "mapping": "english_pack_verified",
+      "rice": "513afb67#4#0",
+      "rt64": "d9a8db270c8a5793"
+    },
+    {
+      "source": "Day3",
+      "part": 1,
+      "label": "最终日破晓",
+      "status": "accepted",
+      "mapping": "english_pack_verified",
+      "rice": "6cbdfad4#4#0",
+      "rt64": "8f829ed5a769d1b9"
+    },
+    {
+      "source": "Day4",
+      "part": 0,
+      "label": "新的一天破晓",
+      "status": "accepted",
+      "mapping": "english_pack_verified",
+      "rice": "659ce941#4#0",
+      "rt64": "d457ae79079d9cec"
+    },
+    {
+      "source": "Day4",
+      "part": 1,
+      "label": "新的一天破晓",
+      "status": "accepted",
+      "mapping": "english_pack_verified",
+      "rice": "7ba663bb#4#0",
+      "rt64": "fe379a84e03184a0"
+    },
+    {
+      "source": "Hours72",
+      "label": "—还剩 72 小时—",
+      "status": "accepted",
+      "mapping": "english_pack_verified",
+      "rice": "c539484b#4#0",
+      "rt64": "b543a475c0570e66"
+    },
+    {
+      "source": "Hours48",
+      "label": "—还剩 48 小时—",
+      "status": "accepted",
+      "mapping": "english_pack_verified",
+      "rice": "175e8807#4#0",
+      "rt64": "35ee2d95d91dfc73"
+    },
+    {
+      "source": "Hours24",
+      "label": "—还剩 24 小时—",
+      "status": "accepted",
+      "mapping": "english_pack_verified",
+      "rice": "90e67135#4#0",
+      "rt64": "8926f4acf21abda8"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+[manifest]
+id = "mm_chinese_localization_texture"
+version = "1.0.0"
+display_name = "MM月陨中文译本_纹理"
+description = """
+《塞尔达传说 魔吉拉的面具》高清中文语言包
+
+此模组要配合“MM月陨中文译本_文本”一起使用，两者缺一不可。
+
+请将此模组置于模组列表的顶端。
+
+github: https://github.com/SilntRavn/MajorasMask-Chinese-Localization
+
+bilibili: SilntRavn
+"""
+short_description = "《魔吉拉的面具》高清中文语言包(纹理)"
+authors = [ "SilntRavn" ]
+game_id = "mm"
+minimum_recomp_version = "1.2.2"
+dependencies = ["mm_chinese_localization_text:1.0.0"]
+optional_dependencies = ["mm_recomp_better_double_sot:1.0.0", "owls_never_quit:1.0.0"]

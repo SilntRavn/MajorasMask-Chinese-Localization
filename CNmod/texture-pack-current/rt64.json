@@ -1,0 +1,2710 @@
+{
+    "configuration": {
+        "autoPath": "rice",
+        "configurationVersion": 3,
+        "hashVersion": 5,
+        "defaultOperation": "stream",
+        "defaultShift": "none"
+    },
+    "extraFiles": [],
+    "operationFilters": [],
+    "shiftFilters": [],
+    "textures": [
+        {
+            "hashes": {
+                "rice": "6ddfd26a#3#0",
+                "rt64": "ee4107fe4ca23023"
+            },
+            "path": "CN\\Item Names\\AllNightMask",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "f3b1e50b#3#0",
+                "rt64": "14e73c3f26be6b3e"
+            },
+            "path": "CN\\Item Names\\BigKey",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "85ea5397#3#0",
+                "rt64": "acfd243b55001ea3"
+            },
+            "path": "CN\\Item Names\\BigPoe",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "99578fae#3#0",
+                "rt64": "e07d0b8fa9d8554f"
+            },
+            "path": "CN\\Item Names\\BlastMask",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "998f841c#3#0",
+                "rt64": "312e6aa6e55e94cb"
+            },
+            "path": "CN\\Item Names\\BlueFire",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "ac4a494b#3#0",
+                "rt64": "814c1b17b286579f"
+            },
+            "path": "CN\\Item Names\\BluePotion",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "3bde5905#3#0",
+                "rt64": "3db2a05abf7d4f09"
+            },
+            "path": "CN\\Item Names\\BombBag20",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "52d84a26#3#0",
+                "rt64": "2ace69ab63d90d81"
+            },
+            "path": "CN\\Item Names\\BombBag30",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "c2bf6514#3#0",
+                "rt64": "d3b5d2edc3f70391"
+            },
+            "path": "CN\\Item Names\\BombBag40",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "d0bd6b6f#3#0",
+                "rt64": "d2b7fbc7961b9253"
+            },
+            "path": "CN\\Item Names\\Bombchu",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "2734a74e#3#0",
+                "rt64": "62f1af26aed47342"
+            },
+            "path": "CN\\Item Names\\Bomb",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "6d61f242#3#0",
+                "rt64": "ebeaf917a8fb83b8"
+            },
+            "path": "CN\\Item Names\\BombersNotebook",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "755feafc#3#0",
+                "rt64": "5b7550d1c11f17b6"
+            },
+            "path": "CN\\Item Names\\BremenMask",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "f111d916#3#0",
+                "rt64": "02781ac3d777ec4e"
+            },
+            "path": "CN\\Item Names\\Bug",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "18391dcf#3#0",
+                "rt64": "9965a2369953bc6e"
+            },
+            "path": "CN\\Item Names\\BunnyHood",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "a2fc7053#3#0",
+                "rt64": "c9ff90caa2d922e3"
+            },
+            "path": "CN\\Item Names\\CaptainsHat",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "60b30731#3#0",
+                "rt64": "1c2ab8ecef2b0f2e"
+            },
+            "path": "CN\\Item Names\\ChateauRomani",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "bdcd7dc9#3#0",
+                "rt64": "369b8ebec0110f95"
+            },
+            "path": "CN\\Item Names\\CircusLeadersMask",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "394cde76#3#0",
+                "rt64": "047523f0ace08ef8"
+            },
+            "path": "CN\\Item Names\\Compass",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "47fd6800#3#0",
+                "rt64": "6f72e0b0f7b25969"
+            },
+            "path": "CN\\Item Names\\CouplesMask",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "1910c58e#3#0",
+                "rt64": "d293023194ff298d"
+            },
+            "path": "CN\\Item Names\\DekuMask",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "d5d34836#3#0",
+                "rt64": "cfdae41caf1151dc"
+            },
+            "path": "CN\\Item Names\\DekuNut",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "e0a1eec0#3#0",
+                "rt64": "d2c418f5b4575f2a"
+            },
+            "path": "CN\\Item Names\\DekuPrincess",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "0440680c#3#0",
+                "rt64": "86b98c3948ebf9d0"
+            },
+            "path": "CN\\Item Names\\DekuStick",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "ff979cea#3#0",
+                "rt64": "93b37fbb33c0228f"
+            },
+            "path": "CN\\Item Names\\DonGerosMask",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "d9606cf2#3#0",
+                "rt64": "0d72c531a1c61bcd"
+            },
+            "path": "CN\\Item Names\\DungeonMap",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "3d7ad393#3#0",
+                "rt64": "1560b2f63f70b439"
+            },
+            "path": "CN\\Item Names\\ElegyOfEmptyness",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "60b29160#3#0",
+                "rt64": "b2019dd70ab02e1d"
+            },
+            "path": "CN\\Item Names\\EmptyBottle",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "1aa5eecb#3#0",
+                "rt64": "c202f9c3192e400f"
+            },
+            "path": "CN\\Item Names\\EponasSong",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "239ab367#3#0",
+                "rt64": "eed654ade2a7d130"
+            },
+            "path": "CN\\Item Names\\Fairy",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "a8e5fc01#3#0",
+                "rt64": "94755387a6e5f408"
+            },
+            "path": "CN\\Item Names\\FierceDeitysMask",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "2316a8a1#3#0",
+                "rt64": "23cb07a217259a14"
+            },
+            "path": "CN\\Item Names\\FireArrow",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "f70faf8c#3#0",
+                "rt64": "e04f66ec8c4f6a37"
+            },
+            "path": "CN\\Item Names\\Fish",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "98c5f834#3#0",
+                "rt64": "5c90cdccd9245c29"
+            },
+            "path": "CN\\Item Names\\FullMilk",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "f984d28a#3#0",
+                "rt64": "2300e07cb2329d37"
+            },
+            "path": "CN\\Item Names\\GarosMask",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "d7331e13#3#0",
+                "rt64": "56338b66f6d3dce2"
+            },
+            "path": "CN\\Item Names\\GiantsMask",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "acaec6ba#3#0",
+                "rt64": "1178b8a1972f78fb"
+            },
+            "path": "CN\\Item Names\\GibdoMask",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "7f72efd7#3#0",
+                "rt64": "5ece21fd1e03019a"
+            },
+            "path": "CN\\Item Names\\GildedSword",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "9c245796#3#0",
+                "rt64": "d39126f3fb80a945"
+            },
+            "path": "CN\\Item Names\\GohtsRemains",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "01efd8c4#3#0",
+                "rt64": "b66b59cffcba182c"
+            },
+            "path": "CN\\Item Names\\GoldDust",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "91521c1c#3#0",
+                "rt64": "919a4dc687f2b38b"
+            },
+            "path": "CN\\Item Names\\GoronLullaby",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "b58a2e78#3#0",
+                "rt64": "660e37b7f6e08b3e"
+            },
+            "path": "CN\\Item Names\\GoronMask",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "326f38a3#3#0",
+                "rt64": "cc61cf3c10b495a7"
+            },
+            "path": "CN\\Item Names\\GreatFairysMask",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "6d16c29d#3#0",
+                "rt64": "05c991887a7cd772"
+            },
+            "path": "CN\\Item Names\\GreatFairysSword",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "6a4a1049#3#0",
+                "rt64": "042ef75b9795a32e"
+            },
+            "path": "CN\\Item Names\\GreenPotion",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "e7487700#3#0",
+                "rt64": "633848465460dfb7"
+            },
+            "path": "CN\\Item Names\\GyorgsRemains",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "acdd526b#3#0",
+                "rt64": "7145e692469c00e9"
+            },
+            "path": "CN\\Item Names\\HalfMilk",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "127f3506#3#0",
+                "rt64": "ebe31440f75f3457"
+            },
+            "path": "CN\\Item Names\\HerosBow",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "895f57e2#3#0",
+                "rt64": "9511ec554ed1f790"
+            },
+            "path": "CN\\Item Names\\HerosShield",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "d382dd1c#3#0",
+                "rt64": "b3a91d51a380c6ff"
+            },
+            "path": "CN\\Item Names\\Hookshot",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "dd307c4d#3#0",
+                "rt64": "7e0d520a7d9558fe"
+            },
+            "path": "CN\\Item Names\\HotSpringWater",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "11d3a6b1#3#0",
+                "rt64": "a8aff911560a1d31"
+            },
+            "path": "CN\\Item Names\\IceArrow",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "5d51128a#3#0",
+                "rt64": "50c8cb143830407a"
+            },
+            "path": "CN\\Item Names\\KafeisMask",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "1cb2f6ab#3#0",
+                "rt64": "49debe02ea7befcf"
+            },
+            "path": "CN\\Item Names\\KamarosMask",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "55767cf2#3#0",
+                "rt64": "2c95eab087feea26"
+            },
+            "path": "CN\\Item Names\\KeatonMask",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "47f0fc8d#3#0",
+                "rt64": "beabd6055d17301f"
+            },
+            "path": "CN\\Item Names\\KokiriSword",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "3b86f724#3#0",
+                "rt64": "ea150c51648bc398"
+            },
+            "path": "CN\\Item Names\\LandTitleDeed",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "445a5bf7#3#0",
+                "rt64": "2f1ab2d52d8f21d0"
+            },
+            "path": "CN\\Item Names\\LensOfTruth",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "63dc46e7#3#0",
+                "rt64": "8e6bf623818ac78c"
+            },
+            "path": "CN\\Item Names\\LetterToKafei",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "b026009d#3#0",
+                "rt64": "3622c030eb3a2872"
+            },
+            "path": "CN\\Item Names\\LightArrow",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "7c9d1c88#3#0",
+                "rt64": "ec3265cf109b3c6a"
+            },
+            "path": "CN\\Item Names\\LullabyIntro",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "8ca9318b#3#0",
+                "rt64": "d40f8002960dde5d"
+            },
+            "path": "CN\\Item Names\\MagicalMushroom",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "06de75b1#3#0",
+                "rt64": "83f4ab559467c599"
+            },
+            "path": "CN\\Item Names\\MagicBeans",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "fb33df68#3#0",
+                "rt64": "7d2dfd8872484cb6"
+            },
+            "path": "CN\\Item Names\\MaskOfScents",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "ec130772#3#0",
+                "rt64": "1e2f3eb595bf6772"
+            },
+            "path": "CN\\Item Names\\MaskOfTruth",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "85100d56#3#0",
+                "rt64": "ffeab126452fa137"
+            },
+            "path": "CN\\Item Names\\MirrorShield",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "ffeb3bd7#3#0",
+                "rt64": "9d8a1b3d2f156443"
+            },
+            "path": "CN\\Item Names\\MoonsTear",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "705ece47#3#0",
+                "rt64": "729390baa98adc14"
+            },
+            "path": "CN\\Item Names\\MountainTitleDeed",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "81b9f743#3#0",
+                "rt64": "5b5137a5c46325cc"
+            },
+            "path": "CN\\Item Names\\NewWaveBossaNova",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "87002fc8#3#0",
+                "rt64": "4ea0b78e6bea6bea"
+            },
+            "path": "CN\\Item Names\\OathToOrder",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "4a7b05c4#3#0",
+                "rt64": "b11f93bd312752fb"
+            },
+            "path": "CN\\Item Names\\OcarinaOfTime",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "de47e70d#3#0",
+                "rt64": "1daaec061e7ae75a"
+            },
+            "path": "CN\\Item Names\\OceanTitleDeed",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "a8e2c638#3#0",
+                "rt64": "3feaabef50047ea3"
+            },
+            "path": "CN\\Item Names\\OdolwasRemains",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "dfa33158#3#0",
+                "rt64": "0d8f63acb9fe4121"
+            },
+            "path": "CN\\Item Names\\PendantOfMemories",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "c9c094b0#3#0",
+                "rt64": "61ca93377febe75d"
+            },
+            "path": "CN\\Item Names\\PictographBox",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "8011ca6e#3#0",
+                "rt64": "df347d7083b6a873"
+            },
+            "path": "CN\\Item Names\\PieceOfHeart",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "a4790074#3#0",
+                "rt64": "d926956cf4d024e8"
+            },
+            "path": "CN\\Item Names\\Poe",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "e9affecb#3#0",
+                "rt64": "86e42f5f935aee68"
+            },
+            "path": "CN\\Item Names\\PostmansHat",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "6adb332d#3#0",
+                "rt64": "78ddff971cb2f3d0"
+            },
+            "path": "CN\\Item Names\\PowderKeg",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "515ac101#3#0",
+                "rt64": "10691018c1471e4d"
+            },
+            "path": "CN\\Item Names\\Quiver30",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "390bba66#3#0",
+                "rt64": "76d4f69c15ad8224"
+            },
+            "path": "CN\\Item Names\\Quiver40",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "e2eb47ec#3#0",
+                "rt64": "ec7395325842dd65"
+            },
+            "path": "CN\\Item Names\\Quiver50",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "def59b58#3#0",
+                "rt64": "ae8c795b6f625951"
+            },
+            "path": "CN\\Item Names\\RazorSword",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "416367a0#3#0",
+                "rt64": "b290e9883ca6e4fb"
+            },
+            "path": "CN\\Item Names\\RedPotion",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "eec6110a#3#0",
+                "rt64": "3f144ee1d820c58e"
+            },
+            "path": "CN\\Item Names\\RomanisMask",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "f427ba1d#3#0",
+                "rt64": "be9d7bd27bbe245a"
+            },
+            "path": "CN\\Item Names\\RoomKey",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "229bfca5#3#0",
+                "rt64": "f1539bd9b1065ed6"
+            },
+            "path": "CN\\Item Names\\SeaHorse",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "6e676d19#3#0",
+                "rt64": "a6ee6b6c6f98f9e8"
+            },
+            "path": "CN\\Item Names\\SonataOfAwakening",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "487f3c20#3#0",
+                "rt64": "ae9cf6cf920fe11a"
+            },
+            "path": "CN\\Item Names\\SongOfHealing",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "c502a615#3#0",
+                "rt64": "4f9342815be22678"
+            },
+            "path": "CN\\Item Names\\SongOfSoaring",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "a1fccf18#3#0",
+                "rt64": "077cbba4969359cc"
+            },
+            "path": "CN\\Item Names\\SongOfStorms",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "5032d637#3#0",
+                "rt64": "d4ccd48f859b24c2"
+            },
+            "path": "CN\\Item Names\\SongOfTime",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "6b9ff60a#3#0",
+                "rt64": "001bf87acc3c2dec"
+            },
+            "path": "CN\\Item Names\\SpecialDeliveryToMama",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "5a23c9b7#3#0",
+                "rt64": "dfc17f78abc24d81"
+            },
+            "path": "CN\\Item Names\\SpringWater",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "b81d543b#3#0",
+                "rt64": "a1449e86db5e4b87"
+            },
+            "path": "CN\\Item Names\\StoneMask",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "374e90d5#3#0",
+                "rt64": "3d11e932a03e7c03"
+            },
+            "path": "CN\\Item Names\\StrayFairies",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "2b0bb8f7#3#0",
+                "rt64": "1c226cf2b44e6513"
+            },
+            "path": "CN\\Item Names\\SwampTitleDeed",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "921af30a#3#0",
+                "rt64": "ce8ea921b834b605"
+            },
+            "path": "CN\\Item Names\\TwinmoldsRemains",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "ebf39f2d#3#0",
+                "rt64": "4a1e31e0e031e47e"
+            },
+            "path": "CN\\Item Names\\ZoraEgg",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "50b91c6b#3#0",
+                "rt64": "10834229acba7c9a"
+            },
+            "path": "CN\\Item Names\\ZoraMask",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "e076592a#3#0",
+                "rt64": "0d9af1c661054461"
+            },
+            "path": "CN\\Action Prompts\\Attack",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "10f7da86#3#0",
+                "rt64": "ef8e70703843f06d"
+            },
+            "path": "CN\\Action Prompts\\Check",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "3830e130#3#0",
+                "rt64": "32006da071b83404"
+            },
+            "path": "CN\\Action Prompts\\Climb",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "f71e51b2#3#0",
+                "rt64": "88a16db7e4fb8e31"
+            },
+            "path": "CN\\Action Prompts\\Curl",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "4221f1ea#3#0",
+                "rt64": "f7d14cd4f947bf00"
+            },
+            "path": "CN\\Action Prompts\\Dance",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "7e452212#3#0",
+                "rt64": "f8c1acbb16f20aa5"
+            },
+            "path": "CN\\Action Prompts\\Decide",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "0cb11d70#3#0",
+                "rt64": "3e9351c30f20f5cf"
+            },
+            "path": "CN\\Action Prompts\\Dive",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "1c5ebfa5#3#0",
+                "rt64": "48571f94e3f88771"
+            },
+            "path": "CN\\Action Prompts\\Down",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "289d8afe#3#0",
+                "rt64": "dcf5512bf726f06e"
+            },
+            "path": "CN\\Action Prompts\\Drop",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "1c3b95407e6d0ef0"
+            },
+            "path": "CN\\Action Prompts\\Enter",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "71c21882#3#0",
+                "rt64": "f47f385c1246f137"
+            },
+            "path": "CN\\Action Prompts\\Explode",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "6cf82417#3#0",
+                "rt64": "c81daa99acb7fe61"
+            },
+            "path": "CN\\Action Prompts\\Faster",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "299f7315#3#0",
+                "rt64": "3b97a233fee5162c"
+            },
+            "path": "CN\\Action Prompts\\Grab",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "0483e651#3#0",
+                "rt64": "12f312f289da6d0f"
+            },
+            "path": "CN\\Action Prompts\\Info",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "c8775f44#3#0",
+                "rt64": "f5a7b67f672e125f"
+            },
+            "path": "CN\\Action Prompts\\Jump",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "7e208772#3#0",
+                "rt64": "b37cf3fd99e16cb0"
+            },
+            "path": "CN\\Action Prompts\\March",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "4a84d056#3#0",
+                "rt64": "7a839fad1fd5bfba"
+            },
+            "path": "CN\\Action Prompts\\Next",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "c9caceb5#3#0",
+                "rt64": "8b8ae30994998dc3"
+            },
+            "path": "CN\\Action Prompts\\Num1",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "edf6ecbe#3#0",
+                "rt64": "994173a1a0230043"
+            },
+            "path": "CN\\Action Prompts\\Num2",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "f0ebcc89#3#0",
+                "rt64": "d06cbb5ae212e547"
+            },
+            "path": "CN\\Action Prompts\\Num3",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "89bf7d4d#3#0",
+                "rt64": "31a5f853a1af8b64"
+            },
+            "path": "CN\\Action Prompts\\Num4",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "10cf9bc2#3#0",
+                "rt64": "7af260425d58a6fd"
+            },
+            "path": "CN\\Action Prompts\\Num5",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "2b07b07a#3#0",
+                "rt64": "d56b14642174d052"
+            },
+            "path": "CN\\Action Prompts\\Num6",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "ecdc9296#3#0",
+                "rt64": "162841fd1ee9ddeb"
+            },
+            "path": "CN\\Action Prompts\\Num7",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "d0ba8bdb#3#0",
+                "rt64": "4c4aeef3322de388"
+            },
+            "path": "CN\\Action Prompts\\Num8",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "e618dc07#3#0",
+                "rt64": "faba567cc2e9f5c1"
+            },
+            "path": "CN\\Action Prompts\\Open",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "7b63eb37#3#0",
+                "rt64": "200a0ad524f0cd8d"
+            },
+            "path": "CN\\Action Prompts\\Pound",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "343ad226#3#0",
+                "rt64": "85b8adc402814414"
+            },
+            "path": "CN\\Action Prompts\\Punch",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "4795810b#3#0",
+                "rt64": "9733f173df966d31"
+            },
+            "path": "CN\\Action Prompts\\PutAway",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "9836a8fed0f7e160"
+            },
+            "path": "CN\\Action Prompts\\Quit",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "44de5cd367eacdd3"
+            },
+            "path": "CN\\Action Prompts\\Reel",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "162f945b#3#0",
+                "rt64": "bea826d69aa31eff"
+            },
+            "path": "CN\\Action Prompts\\Return",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "06bb7fd0#3#0",
+                "rt64": "0e4f167483b52c27"
+            },
+            "path": "CN\\Action Prompts\\Shoot",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "3572a7ab#3#0",
+                "rt64": "eb2b7e37a2cc12c3"
+            },
+            "path": "CN\\Action Prompts\\Snap",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "56567465#3#0",
+                "rt64": "1e7ac1fbff83a261"
+            },
+            "path": "CN\\Action Prompts\\Speak",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "3d0cdc40#3#0",
+                "rt64": "1bd282644d9713e7"
+            },
+            "path": "CN\\Action Prompts\\Stop",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "ce9ae0a9#3#0",
+                "rt64": "6154314b39b2b5cd"
+            },
+            "path": "CN\\Action Prompts\\Surface",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "450570a7#3#0",
+                "rt64": "77c3eb283e486dd0"
+            },
+            "path": "CN\\Action Prompts\\Swim",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "c6e7fe19#3#0",
+                "rt64": "14a054739b2f435d"
+            },
+            "path": "CN\\Action Prompts\\Throw",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "9f9b78f1#3#0",
+                "rt64": "093a87344d7eaded"
+            },
+            "path": "CN\\Action Prompts\\Warp",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "5a32e505#3#1",
+                "rt64": "25d5bb234737cdbd"
+            },
+            "path": "CN\\Pause Menu\\GreatBayTitle",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "6ec5623b#3#1",
+                "rt64": "9fe56aadb30e5a8c"
+            },
+            "path": "CN\\Pause Menu\\SnowheadTitle",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "baa65604#3#1",
+                "rt64": "542d7c7e740c4e31"
+            },
+            "path": "CN\\Pause Menu\\StoneTowerTitle",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "79e02115241ee985"
+            },
+            "path": "CN\\Pause Menu\\ToDecide",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "0eff3b89#3#0",
+                "rt64": "e42ff6084b7cdb24"
+            },
+            "path": "CN\\Pause Menu\\ToEquip",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "9ce865df#3#0",
+                "rt64": "5cb0443ca1e8ffb4"
+            },
+            "path": "CN\\Pause Menu\\ToMap",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "a8d851a5#3#0",
+                "rt64": "fc8336548dd59dbc"
+            },
+            "path": "CN\\Pause Menu\\ToMasks",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "0d19236a#3#0",
+                "rt64": "21e7f66cbbb2e47a"
+            },
+            "path": "CN\\Pause Menu\\ToPlayMelody",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "b82e297e#3#0",
+                "rt64": "da163104bd3e3227"
+            },
+            "path": "CN\\Pause Menu\\ToQuestStatus",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "473eacfb#3#0",
+                "rt64": "7369dfe97c03c5c1"
+            },
+            "path": "CN\\Pause Menu\\ToSelectItem",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "d9086b57#3#0",
+                "rt64": "46f0692e56403b23"
+            },
+            "path": "CN\\Pause Menu\\ToViewNotebook",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "72d63ce509a38bf3"
+            },
+            "path": "CN\\Pause Menu\\WoodfallTitle",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "3071fd84#3#0",
+                "rt64": "f42aa1904955c3de"
+            },
+            "path": "CN\\Map Names\\ClockTown",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "db2e5568#3#0",
+                "rt64": "c3f18d23960507b4"
+            },
+            "path": "CN\\Map Names\\DekuPalace",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "7596032d#3#0",
+                "rt64": "a7c311352c0a2cb5"
+            },
+            "path": "CN\\Map Names\\GoronVillage",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "6ff959f5#3#0",
+                "rt64": "ce1aadb25bbe0e1b"
+            },
+            "path": "CN\\Map Names\\GreatBayCoast",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "108e2299#3#0",
+                "rt64": "ff681374e542cd77"
+            },
+            "path": "CN\\Map Names\\GreatBay",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "f0040205#3#0",
+                "rt64": "8f80cecc85a66286"
+            },
+            "path": "CN\\Map Names\\IkanaCanyon",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "0c2759ae#3#0",
+                "rt64": "c82710b96bcf93d4"
+            },
+            "path": "CN\\Map Names\\IkanaGraveyard",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "f0a6040f#3#0",
+                "rt64": "f6168bc8f403c1f5"
+            },
+            "path": "CN\\Map Names\\MilkRoad",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "f441a88d#3#0",
+                "rt64": "cb3bb72a5e169d10"
+            },
+            "path": "CN\\Map Names\\MountainVillage",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "1e8008ad#3#0",
+                "rt64": "24fadc920ff001f9"
+            },
+            "path": "CN\\Map Names\\RomaniRanch",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "47164a68#3#0",
+                "rt64": "6b4d94450ab4a8da"
+            },
+            "path": "CN\\Map Names\\Snowhead",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "22d0d0a4#3#0",
+                "rt64": "bdf4705ed3a31a8b"
+            },
+            "path": "CN\\Map Names\\SouthernSwamp",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "fb59979b#3#0",
+                "rt64": "b3b82b1cf82b669e"
+            },
+            "path": "CN\\Map Names\\StoneTower",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "83f0b430#3#0",
+                "rt64": "49318d3326398537"
+            },
+            "path": "CN\\Map Names\\Woodfall",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "4b0f885c#3#0",
+                "rt64": "9ba28317b9da75a1"
+            },
+            "path": "CN\\Map Names\\ZoraCape",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "6756ea02#3#0",
+                "rt64": "3d92afa90de140be"
+            },
+            "path": "CN\\Map Names\\ZoraHall",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "b7f909e1#3#1",
+                "rt64": "525e7d848fcc5826"
+            },
+            "path": "CN\\File Select\\AreYouSureCopy",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "b7f90af0#3#1",
+                "rt64": "6d5da25f3ad736f6"
+            },
+            "path": "CN\\File Select\\AreYouSureErase",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "bda8d188#3#1",
+                "rt64": "f72d3cd05b8db0f2"
+            },
+            "path": "CN\\File Select\\CopyToWhichFile",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "fa7b318a#3#1",
+                "rt64": "a698c4029120fa24"
+            },
+            "path": "CN\\File Select\\CopyWhichFile",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "049c4cfa#3#1",
+                "rt64": "5a35edfa1a6584a1"
+            },
+            "path": "CN\\File Select\\DecideCancel",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "20077d68#3#1",
+                "rt64": "eddc5d59545db7db"
+            },
+            "path": "CN\\File Select\\DecideSave",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "55a61e9c#3#1",
+                "rt64": "70315d4b47483b3d"
+            },
+            "path": "CN\\File Select\\EraseWhichFile",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "0f85772e#3#1",
+                "rt64": "8721b4a502069a9e"
+            },
+            "path": "CN\\File Select\\FileCopied",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "753402ef#3#1",
+                "rt64": "79f8700d3c6f22fe"
+            },
+            "path": "CN\\File Select\\FileEmpty",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "cfd5f3f0#3#1",
+                "rt64": "2c3f196ec883f539"
+            },
+            "path": "CN\\File Select\\FileErased",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "86b74de8#3#1",
+                "rt64": "661e40306ab9e59f"
+            },
+            "path": "CN\\File Select\\FileInUse",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "0dca4039#4#0",
+                "rt64": "74a6270c2563cafa"
+            },
+            "path": "CN\\File Select\\FinalDay",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "b9dc9042#4#0",
+                "rt64": "c8e9126b194acc58"
+            },
+            "path": "CN\\File Select\\FirstDay",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "fb4721e7#4#0",
+                "rt64": "708cacd22cbffbf5"
+            },
+            "path": "CN\\File Select\\MASKS",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "651db6fd#3#1",
+                "rt64": "cd706cb658aa6741"
+            },
+            "path": "CN\\File Select\\Name",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "33b3bb89#3#1",
+                "rt64": "9ba293479760ed8d"
+            },
+            "path": "CN\\File Select\\NoEmptyFile",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "cc85308f#3#1",
+                "rt64": "409708fccffe0835"
+            },
+            "path": "CN\\File Select\\NoFileToCopy",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "3d70a1a9#3#1",
+                "rt64": "280768a32166164a"
+            },
+            "path": "CN\\File Select\\NoFileToErase",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "283bffa6#3#1",
+                "rt64": "0dd36e162d9c3fa9"
+            },
+            "path": "CN\\File Select\\OpenThisFile",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "c2718399#3#1",
+                "rt64": "b8f55422fc8dfa68"
+            },
+            "path": "CN\\File Select\\Options",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "4e864b2f#3#1",
+                "rt64": "bea782dc65f43e13"
+            },
+            "path": "CN\\File Select\\PleaseSelectAFile",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "3a4b7341#3#1",
+                "rt64": "88f2164e0629220c"
+            },
+            "path": "CN\\File Select\\PleaseWait",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "68cca12c#4#0",
+                "rt64": "41cbfca5ad91890c"
+            },
+            "path": "CN\\File Select\\SecondDay",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "35ede436#3#2",
+                "rt64": "b60021a5abfe0c04"
+            },
+            "path": "CN\\File Select Buttons\\CopyButton",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "809511ef#3#2",
+                "rt64": "51f195ecd0459d7c"
+            },
+            "path": "CN\\File Select Buttons\\EraseButton",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "0e305e28#3#2",
+                "rt64": "ab7be87d9ba2a22f"
+            },
+            "path": "CN\\File Select Buttons\\YesButton",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "b42b6a9d#3#2",
+                "rt64": "d301f60e2b7afaca"
+            },
+            "path": "CN\\File Select Buttons\\QuitButton",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "259dab31#3#2",
+                "rt64": "e3c11d70d29a39b8"
+            },
+            "path": "CN\\File Select Buttons\\File1Button",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "ccd002e7#3#2",
+                "rt64": "4c66fc548d665de5"
+            },
+            "path": "CN\\File Select Buttons\\File2Button",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "155cf5662c9d5b72"
+            },
+            "path": "CN\\Recomp Buttons\\RewindButton",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "6aecdfd90812480f"
+            },
+            "path": "CN\\Pause Menu\\ZoomText",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "68cf5549#3#1",
+                "rt64": "1ad77eac477f6505"
+            },
+            "path": "CN\\Pause Composite Titles\\Map0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "d4fa930c#3#1",
+                "rt64": "3331b06be5d95bf8"
+            },
+            "path": "CN\\Pause Composite Titles\\Map0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "260f1508#3#1",
+                "rt64": "03b94c7ce37cfad0"
+            },
+            "path": "CN\\Pause Composite Titles\\Map0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "29ca0ba7#3#1",
+                "rt64": "3e0ea439910e3126"
+            },
+            "path": "CN\\Pause Composite Titles\\Map0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "da173d0b#3#1",
+                "rt64": "60c712c065eb9592"
+            },
+            "path": "CN\\Pause Composite Titles\\Map0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "dbe82f9e#3#1",
+                "rt64": "a8c4c4385f0ab42c"
+            },
+            "path": "CN\\Pause Composite Titles\\Map0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "427bd915#3#1",
+                "rt64": "4c20e232154fa64f"
+            },
+            "path": "CN\\Pause Composite Titles\\Map0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "0fae2dd0#3#1",
+                "rt64": "9b9a0557826c5230"
+            },
+            "path": "CN\\Pause Composite Titles\\Masks0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "9ad14e25#3#1",
+                "rt64": "4ee5a6f57be914d6"
+            },
+            "path": "CN\\Pause Composite Titles\\Masks0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "183bbb6a#3#1",
+                "rt64": "03e0ded19a1000d3"
+            },
+            "path": "CN\\Pause Composite Titles\\Masks0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "d47b0a6e#3#1",
+                "rt64": "7b2d3056ff8509b6"
+            },
+            "path": "CN\\Pause Composite Titles\\Masks0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "edebdb66#3#1",
+                "rt64": "ea7164d109e7f559"
+            },
+            "path": "CN\\Pause Composite Titles\\Masks0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "da4c9e34#3#1",
+                "rt64": "4b3f1b04cf84bf8c"
+            },
+            "path": "CN\\Pause Composite Titles\\Masks0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "d0749372#3#1",
+                "rt64": "cef75edaae007883"
+            },
+            "path": "CN\\Pause Composite Titles\\Masks0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "8dd07908#3#1",
+                "rt64": "c45a7cdaf980810e"
+            },
+            "path": "CN\\Pause Composite Titles\\QuestStatus0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "a9c06827#3#1",
+                "rt64": "a9688cbc7947dd97"
+            },
+            "path": "CN\\Pause Composite Titles\\QuestStatus0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "f1a3f3fd#3#1",
+                "rt64": "d65abaf9b7b8f400"
+            },
+            "path": "CN\\Pause Composite Titles\\QuestStatus0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "048fdaff#3#1",
+                "rt64": "8515172b0dc933e5"
+            },
+            "path": "CN\\Pause Composite Titles\\QuestStatus0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "de1851cd#3#1",
+                "rt64": "0c16fe4a5dad0063"
+            },
+            "path": "CN\\Pause Composite Titles\\QuestStatus0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "e1aa7218#3#1",
+                "rt64": "1016a7fbd297dc48"
+            },
+            "path": "CN\\Pause Composite Titles\\QuestStatus0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "7bc016da#3#1",
+                "rt64": "ac8575f2deedf086"
+            },
+            "path": "CN\\Pause Composite Titles\\QuestStatus0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "bb3979ef#3#1",
+                "rt64": "08f1c5cbc3158c11"
+            },
+            "path": "CN\\Pause Composite Titles\\QuestStatus1",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "93a186a2#3#1",
+                "rt64": "415e3d8019af3afe"
+            },
+            "path": "CN\\Pause Composite Titles\\QuestStatus1",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "8ebb9508#3#1",
+                "rt64": "16665b935c1e88bf"
+            },
+            "path": "CN\\Pause Composite Titles\\QuestStatus1",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "e22fb36e#3#1",
+                "rt64": "0b3fcddd1b18bd05"
+            },
+            "path": "CN\\Pause Composite Titles\\QuestStatus1",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "4ad5888d#3#1",
+                "rt64": "69ccc94ccd5d473d"
+            },
+            "path": "CN\\Pause Composite Titles\\QuestStatus1",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "230b5ce3#3#1",
+                "rt64": "68c6b81866c2153b"
+            },
+            "path": "CN\\Pause Composite Titles\\QuestStatus1",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "42083a05#3#1",
+                "rt64": "3545d4025f7ca934"
+            },
+            "path": "CN\\Pause Composite Titles\\QuestStatus1",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "719b3d17#3#1",
+                "rt64": "c790cc45ba93cdc6"
+            },
+            "path": "CN\\Pause Composite Titles\\QuestStatus1",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "e3756e08#3#1",
+                "rt64": "bac04b02df7b073d"
+            },
+            "path": "CN\\Pause Composite Titles\\QuestStatus2",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "f26aac88#3#1",
+                "rt64": "e93d3a60d5d5bf99"
+            },
+            "path": "CN\\Pause Composite Titles\\QuestStatus2",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "f20db551#3#1",
+                "rt64": "c8cc10d10b4705f9"
+            },
+            "path": "CN\\Pause Composite Titles\\QuestStatus2",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "dd149a83#3#1",
+                "rt64": "4dc6d2d0ed5d197e"
+            },
+            "path": "CN\\Pause Composite Titles\\QuestStatus2",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "2ade9189#3#1",
+                "rt64": "a3f4256c95690e21"
+            },
+            "path": "CN\\Pause Composite Titles\\QuestStatus2",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "35b1ac9e#3#1",
+                "rt64": "5fc5591481bece0b"
+            },
+            "path": "CN\\Pause Composite Titles\\QuestStatus2",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "40ca0182#3#1",
+                "rt64": "72177d5f9c9ca6a0"
+            },
+            "path": "CN\\Pause Composite Titles\\QuestStatus2",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "a4829ddb#3#1",
+                "rt64": "e961ec1ac291d7ac"
+            },
+            "path": "CN\\Pause Composite Titles\\SelectItem0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "eba85eee#3#1",
+                "rt64": "3843bce571d574b7"
+            },
+            "path": "CN\\Pause Composite Titles\\SelectItem0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "234616d1#3#1",
+                "rt64": "141613dd251af7e7"
+            },
+            "path": "CN\\Pause Composite Titles\\SelectItem0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "1e6421a1#3#1",
+                "rt64": "a7a4df51613b2cb4"
+            },
+            "path": "CN\\Pause Composite Titles\\SelectItem0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "72bcc44f#3#1",
+                "rt64": "dc9f23139a0575fa"
+            },
+            "path": "CN\\Pause Composite Titles\\SelectItem0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "1686d3e8#3#1",
+                "rt64": "2875cceb5a3251f5"
+            },
+            "path": "CN\\Pause Composite Titles\\SelectItem1",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "e7d24120#3#1",
+                "rt64": "bec3f1791402917f"
+            },
+            "path": "CN\\Pause Composite Titles\\SelectItem1",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "07c26eac#3#1",
+                "rt64": "076b7522b5350507"
+            },
+            "path": "CN\\Pause Composite Titles\\SelectItem1",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "4821c931#3#1",
+                "rt64": "a68a06b199fd8895"
+            },
+            "path": "CN\\Pause Composite Titles\\SelectItem1",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "268643f9#3#1",
+                "rt64": "85e2be5ea5e5d367"
+            },
+            "path": "CN\\Pause Composite Titles\\SelectItem1",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "9343762b#3#1",
+                "rt64": "274410da2b798b7b"
+            },
+            "path": "CN\\Pause Composite Titles\\SelectItem1",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "456e8df3#3#1",
+                "rt64": "8cfefa43d00ed901"
+            },
+            "path": "CN\\Pause Composite Titles\\SelectItem1",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "b99083a2#3#1",
+                "rt64": "41d86438ae0b52f0"
+            },
+            "path": "CN\\Pause Composite Titles\\SelectItem1",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "8a77f172#3#1",
+                "rt64": "1e136b301236c6f4"
+            },
+            "path": "CN\\Pause Composite Titles\\SelectItem2",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "7c1a3878#3#1",
+                "rt64": "b9c20e5aef7aa58f"
+            },
+            "path": "CN\\Pause Composite Titles\\SelectItem2",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "3e44acd9#3#1",
+                "rt64": "0db97e0b16cac1d7"
+            },
+            "path": "CN\\Pause Composite Titles\\SelectItem2",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "78a12a4f#3#1",
+                "rt64": "76121a7b55218ce5"
+            },
+            "path": "CN\\Pause Composite Titles\\SelectItem2",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "8c0bb457#3#1",
+                "rt64": "88651ac66bfd6f9c"
+            },
+            "path": "CN\\Pause Composite Titles\\SelectItem2",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "8b17dabd5ffaed27"
+            },
+            "path": "CN\\Recomp Pause Titles\\Map1",
+            "operation": "stream"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "c579eb310de0277d"
+            },
+            "path": "CN\\Recomp Pause Titles\\Map2",
+            "operation": "stream"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "3c3af6b0e3b4e304"
+            },
+            "path": "CN\\Recomp Pause Titles\\Quest Status1",
+            "operation": "stream"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "3a0fd75124f69295"
+            },
+            "path": "CN\\Recomp Pause Titles\\Quest Status2",
+            "operation": "stream"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "9154807842be7fc6"
+            },
+            "path": "CN\\Recomp Pause Titles\\Masks1",
+            "operation": "stream"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "db30876560ca607b"
+            },
+            "path": "CN\\Recomp Pause Titles\\Masks2",
+            "operation": "stream"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "8e4cc1827796ed63"
+            },
+            "path": "CN\\Recomp Pause Titles\\Select Item1",
+            "operation": "stream"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "ca0e0ecb7446b99b"
+            },
+            "path": "CN\\Recomp Pause Titles\\Select Item2",
+            "operation": "stream"
+        },
+        {
+            "hashes": {
+                "rice": "1ff5d41a#4#0",
+                "rt64": "ea44864f9d7acaa1"
+            },
+            "path": "CN\\Day Telop\\Day1_0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "de497747#4#0",
+                "rt64": "2f83d1994c14f5f9"
+            },
+            "path": "CN\\Day Telop\\Day1_1",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "a3c7f242#4#0",
+                "rt64": "de96a39e0694ff64"
+            },
+            "path": "CN\\Day Telop\\Day2_0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "8665918f#4#0",
+                "rt64": "78e6983380c7a549"
+            },
+            "path": "CN\\Day Telop\\Day2_1",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "513afb67#4#0",
+                "rt64": "d9a8db270c8a5793"
+            },
+            "path": "CN\\Day Telop\\Day3_0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "6cbdfad4#4#0",
+                "rt64": "8f829ed5a769d1b9"
+            },
+            "path": "CN\\Day Telop\\Day3_1",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "659ce941#4#0",
+                "rt64": "d457ae79079d9cec"
+            },
+            "path": "CN\\Day Telop\\Day4_0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "7ba663bb#4#0",
+                "rt64": "fe379a84e03184a0"
+            },
+            "path": "CN\\Day Telop\\Day4_1",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "c539484b#4#0",
+                "rt64": "b543a475c0570e66"
+            },
+            "path": "CN\\Day Telop\\Hours72",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "175e8807#4#0",
+                "rt64": "35ee2d95d91dfc73"
+            },
+            "path": "CN\\Day Telop\\Hours48",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "90e67135#4#0",
+                "rt64": "8926f4acf21abda8"
+            },
+            "path": "CN\\Day Telop\\Hours24",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "67f6987f#4#0",
+                "rt64": "33f335e60b09be2a"
+            },
+            "path": "CN\\NES Font Digits\\Digit0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "c87d3ef6#4#0",
+                "rt64": "a2fad790a523022f"
+            },
+            "path": "CN\\NES Font Digits\\Digit1",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "5d0f7404#4#0",
+                "rt64": "043e87fc135b8d9b"
+            },
+            "path": "CN\\NES Font Digits\\Digit2",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "9885fbc3#4#0",
+                "rt64": "d4a08206f26e9997"
+            },
+            "path": "CN\\NES Font Digits\\Digit3",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "cb502b4c#4#0",
+                "rt64": "36b3cd148a149f6e"
+            },
+            "path": "CN\\NES Font Digits\\Digit4",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "a6376f9b#4#0",
+                "rt64": "b7031b87ac1f01dc"
+            },
+            "path": "CN\\NES Font Digits\\Digit5",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "f427c44f#4#0",
+                "rt64": "6859fcc337cf1360"
+            },
+            "path": "CN\\NES Font Digits\\Digit6",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "a5c016d2#4#0",
+                "rt64": "70c5dcec62eb7ed4"
+            },
+            "path": "CN\\NES Font Digits\\Digit7",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "7147a669#4#0",
+                "rt64": "8bdb95b1156041ab"
+            },
+            "path": "CN\\NES Font Digits\\Digit8",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "1d1f3365#4#0",
+                "rt64": "4a11d4332788109f"
+            },
+            "path": "CN\\NES Font Digits\\Digit9",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "842beab8497d7565"
+            },
+            "path": "CN\\HUD Counter Digits\\Digit0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "472184a8054b26a2"
+            },
+            "path": "CN\\HUD Counter Digits\\Digit1",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "1664d989aef54eb3"
+            },
+            "path": "CN\\HUD Counter Digits\\Digit2",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "0b8a02b3777bb962"
+            },
+            "path": "CN\\HUD Counter Digits\\Digit3",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "90dd16371a5dcee0"
+            },
+            "path": "CN\\HUD Counter Digits\\Digit4",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "ec2a93c94457836f"
+            },
+            "path": "CN\\HUD Counter Digits\\Digit5",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "94ef8b8c1504e399"
+            },
+            "path": "CN\\HUD Counter Digits\\Digit6",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "7a0a5bfff184d8b1"
+            },
+            "path": "CN\\HUD Counter Digits\\Digit7",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "df9d79a7347d86d1"
+            },
+            "path": "CN\\HUD Counter Digits\\Digit8",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "bade19f8d2f9a792"
+            },
+            "path": "CN\\HUD Counter Digits\\Digit9",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "a2634a2fda4ee40d"
+            },
+            "path": "CN\\Three Day Clock\\FirstDay",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "7b9bf4a7d4389c6c"
+            },
+            "path": "CN\\Three Day Clock\\SecondDay",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "6fa58f70c043c7c3"
+            },
+            "path": "CN\\Three Day Clock\\FinalDay",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "b3d42ea3#3#1",
+                "rt64": "ec8c2c95a59ba7cc"
+            },
+            "path": "CN\\Bombers Notebook\\FirstDay",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "f9f27fcb#3#1",
+                "rt64": "afdf242708cefa62"
+            },
+            "path": "CN\\Bombers Notebook\\SecondDay",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "dba490d5#3#1",
+                "rt64": "2a9a3a5518389f41"
+            },
+            "path": "CN\\Bombers Notebook\\FinalDay",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "3761b98d#4#0",
+                "rt64": "bb4c92f43480e995"
+            },
+            "path": "CN\\Bombers Notebook\\TimeOfDay",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "7f016e68#4#0",
+                "rt64": "2bd4037e57e8cbe9"
+            },
+            "path": "CN\\Bombers Notebook\\Digit0",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "e521357f#4#0",
+                "rt64": "a85ce3b5d0d8772b"
+            },
+            "path": "CN\\Bombers Notebook\\Digit1",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "0d2d018d#4#0",
+                "rt64": "fd06a03662007047"
+            },
+            "path": "CN\\Bombers Notebook\\Digit2",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "2231bde6#4#0",
+                "rt64": "bf0f4b15f5b8d2df"
+            },
+            "path": "CN\\Bombers Notebook\\Digit3",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "6ff90e34#4#0",
+                "rt64": "2d9e549825732460"
+            },
+            "path": "CN\\Bombers Notebook\\Digit4",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "a5924f50#4#0",
+                "rt64": "0991dc0a3faa2442"
+            },
+            "path": "CN\\Bombers Notebook\\Digit5",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "6f1b87dc#4#0",
+                "rt64": "ed9dc82dcebe0ce9"
+            },
+            "path": "CN\\Bombers Notebook\\Digit6",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "6b414b4a#4#0",
+                "rt64": "b24b4e76f8618349"
+            },
+            "path": "CN\\Bombers Notebook\\Digit7",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "56bcd6fc#4#0",
+                "rt64": "b23df2c7e97b5123"
+            },
+            "path": "CN\\Bombers Notebook\\Digit8",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "fdfa8860#4#0",
+                "rt64": "b16f9a5257c0bc29"
+            },
+            "path": "CN\\Bombers Notebook\\Digit9",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "95015f8f#4#0",
+                "rt64": "4a8792e6f759b887"
+            },
+            "path": "CN\\Bombers Notebook\\DigitColon",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "f627028e90f9410d"
+            },
+            "path": "CN\\Boss Titles\\Odolwa",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "2b4b28d4#3#1",
+                "rt64": "d5091466670005d8"
+            },
+            "path": "CN\\Boss Titles\\OdolwaTop",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "6dfec6ff#3#1",
+                "rt64": "0be4f7b25885c1ad"
+            },
+            "path": "CN\\Boss Titles\\OdolwaBottom",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "7d1623cf16945d86"
+            },
+            "path": "CN\\Boss Titles\\Goht",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "a7ae1aae#3#1",
+                "rt64": "d6ca2d64a481641f"
+            },
+            "path": "CN\\Boss Titles\\GohtTop",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "f327b993#3#1",
+                "rt64": "4642b60c7ab8ef8f"
+            },
+            "path": "CN\\Boss Titles\\GohtBottom",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "c47eb1a8c03d9851"
+            },
+            "path": "CN\\Boss Titles\\Gyorg",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "a4afc8cb#3#1",
+                "rt64": "d724c95820ca255f"
+            },
+            "path": "CN\\Boss Titles\\GyorgTop",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "a60e1192#3#1",
+                "rt64": "9d19d754e73251ba"
+            },
+            "path": "CN\\Boss Titles\\GyorgBottom",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "614fee8812393bca"
+            },
+            "path": "CN\\Boss Titles\\Twinmold",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "dc432adb#3#1",
+                "rt64": "cb4803e83190bfc5"
+            },
+            "path": "CN\\Boss Titles\\TwinmoldTop",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "6461209a#3#1",
+                "rt64": "690867c66eb92e82"
+            },
+            "path": "CN\\Boss Titles\\TwinmoldBottom",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "667101c1e3e04c70"
+            },
+            "path": "CN\\Boss Titles\\MajorasMask",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "3263e6f7#3#1",
+                "rt64": "f3c10ffbba78b3c0"
+            },
+            "path": "CN\\Boss Titles\\MajorasMaskTop",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "9320ff60#3#1",
+                "rt64": "f0a267a2cc20a9b9"
+            },
+            "path": "CN\\Boss Titles\\MajorasMaskBottom",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "aeab6032ce2ef285"
+            },
+            "path": "CN\\Boss Titles\\MajorasIncarnation",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "4b90fa71#3#1",
+                "rt64": "fdca7e378db8567b"
+            },
+            "path": "CN\\Boss Titles\\MajorasIncarnationTop",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "998a0fad#3#1",
+                "rt64": "2401ef0c58b3b67d"
+            },
+            "path": "CN\\Boss Titles\\MajorasIncarnationBottom",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "51834a790054271c"
+            },
+            "path": "CN\\Boss Titles\\MajorasWrath",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "907ffc87#3#1",
+                "rt64": "ce8bb67e1078c998"
+            },
+            "path": "CN\\Boss Titles\\MajorasWrathTop",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "9a4e14df#3#1",
+                "rt64": "4aa4961fe1aa5b76"
+            },
+            "path": "CN\\Boss Titles\\MajorasWrathBottom",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "cf3ec32d1f3c6473"
+            },
+            "path": "CN\\Title Screen\\TranslationCredit",
+            "operation": "stall"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "a34234f6f6da209b"
+            },
+            "path": "CN\\Title Screen\\TitleSubtitle",
+            "operation": "stall"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "bb2f5b8cab2f8ad3"
+            },
+            "path": "CN\\Title Screen\\PressStart",
+            "operation": "stall"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "a36758b017ff48f0"
+            },
+            "path": "CN\\File Select Buttons\\BackspaceButton",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "",
+                "rt64": "20db8a3d3aea9102"
+            },
+            "path": "CN\\File Select Buttons\\ENDButton",
+            "operation": "preload"
+        },
+        {
+            "hashes": {
+                "rice": "e371b52e#3#0",
+                "rt64": "91953923267c6078"
+            },
+            "path": "CN\\Action Prompts\\Tatl",
+            "operation": "preload"
+        }
+    ]
+}

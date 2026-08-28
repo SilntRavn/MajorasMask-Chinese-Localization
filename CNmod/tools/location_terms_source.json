@@ -1,0 +1,428 @@
+[
+  {
+    "id": "0100",
+    "english": "Termina Field",
+    "current": "特美那平原",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0101",
+    "english": "East Clock Town",
+    "current": "时钟镇东区",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0102",
+    "english": "West Clock Town",
+    "current": "时钟镇西区",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0103",
+    "english": "North Clock Town",
+    "current": "时钟镇北区",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0104",
+    "english": "South Clock Town",
+    "current": "时钟镇南区",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0105",
+    "english": "Laundry Pool",
+    "current": "洗衣池",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0106",
+    "english": "Ikana Graveyard",
+    "current": "伊卡纳墓地",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0107",
+    "english": "Town Shooting Gallery",
+    "current": "时钟镇射击场",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0108",
+    "english": "Honey & Darling's Shop",
+    "current": "蜜恋游戏馆",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0109",
+    "english": "Treasure Chest Shop",
+    "current": "宝箱店",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "010A",
+    "english": "Stock Pot Inn",
+    "current": "老灶客栈",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "010B",
+    "english": "The Mayor's Residence",
+    "current": "镇长官邸",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "010C",
+    "english": "Milk Bar",
+    "current": "牛奶吧",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "010D",
+    "english": "Bomb Shop",
+    "current": "炸弹店",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "010E",
+    "english": "Curiosity Shop",
+    "current": "奇物堂",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "010F",
+    "english": "Trading Post",
+    "current": "杂货店",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0110",
+    "english": "Swordsman's School",
+    "current": "剑术道场",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0111",
+    "english": "Post Office",
+    "current": "邮局",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0112",
+    "english": "Lottery Shop",
+    "current": "彩票店",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0113",
+    "english": "Beneath the Graveyard",
+    "current": "墓地之下",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0114",
+    "english": "Astral Observatory",
+    "current": "星象观测台",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0115",
+    "english": "Fairy's Fountain",
+    "current": "大精灵之泉",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0116",
+    "english": "Southern Swamp",
+    "current": "南方沼泽",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0117",
+    "english": "Woodfall",
+    "current": "森林瀑布",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0118",
+    "english": "Deku Palace",
+    "current": "德库宫殿",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0119",
+    "english": "Tourist Information",
+    "current": "沼泽观光中心",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "011A",
+    "english": "Magic Hags' Potion Shop",
+    "current": "魔女药水店",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "011B",
+    "english": "Swamp Shooting Gallery",
+    "current": "沼泽射击场",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "011C",
+    "english": "Deku King's Chamber",
+    "current": "德库王座厅",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "011D",
+    "english": "Woods of Mystery",
+    "current": "不可思议的森林",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "011E",
+    "english": "Swamp Spider House",
+    "current": "沼泽蜘蛛屋",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "011F",
+    "english": "Woodfall Temple",
+    "current": "森林瀑布神殿",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0120",
+    "english": "Deku Shrine",
+    "current": "德库祠堂",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0121",
+    "english": "Fairy's Fountain",
+    "current": "大精灵之泉",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0122",
+    "english": "Mountain Village",
+    "current": "山村",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0123",
+    "english": "Goron Village",
+    "current": "鼓隆村",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0124",
+    "english": "Goron Shrine",
+    "current": "鼓隆祠堂",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0125",
+    "english": "Snowhead",
+    "current": "雪之巅",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0126",
+    "english": "Goron Racetrack",
+    "current": "鼓隆赛道",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0127",
+    "english": "Mountain Smithy",
+    "current": "山村铁匠铺",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0129",
+    "english": "Goron Shop",
+    "current": "鼓隆商店",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "012A",
+    "english": "Goron Graveyard",
+    "current": "鼓隆墓地",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "012B",
+    "english": "Snowhead Temple",
+    "current": "雪之巅神殿",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "012C",
+    "english": "Secret Shrine",
+    "current": "秘密祠堂",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "012D",
+    "english": "Fairy's Fountain",
+    "current": "大精灵之泉",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "012E",
+    "english": "Romani Ranch",
+    "current": "罗曼妮牧场",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "012F",
+    "english": "Cucco Shack",
+    "current": "咕咕鸡小屋",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0130",
+    "english": "Doggy Racetrack",
+    "current": "小狗赛道",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0131",
+    "english": "Gorman Track",
+    "current": "戈尔曼赛道",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0132",
+    "english": "Mama's House",
+    "current": "妈妈之家",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0134",
+    "english": "Great Bay Coast",
+    "current": "大海湾海岸",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0135",
+    "english": "Pinnacle Rock",
+    "current": "尖峰岩",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0136",
+    "english": "Zora Hall",
+    "current": "卓拉大厅",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0137",
+    "english": "Waterfall Rapids",
+    "current": "瀑布激流",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0138",
+    "english": "Pirates' Fortress",
+    "current": "海盗要塞",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0139",
+    "english": "Great Bay",
+    "current": "大海湾",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "013A",
+    "english": "Marine Research Lab",
+    "current": "海洋研究所",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "013B",
+    "english": "Fisherman's Hut",
+    "current": "渔夫小屋",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "013D",
+    "english": "Great Bay Temple",
+    "current": "大海湾神殿",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "013E",
+    "english": "Fairy's Fountain",
+    "current": "大精灵之泉",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "013F",
+    "english": "Oceanside Spider House",
+    "current": "海滨蜘蛛屋",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0140",
+    "english": "Stone Tower",
+    "current": "石塔",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0141",
+    "english": "Ikana Canyon",
+    "current": "伊卡纳峡谷",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0142",
+    "english": "Ancient Castle of Ikana",
+    "current": "伊卡纳古城",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0143",
+    "english": "Sakon's Hideout",
+    "current": "萨孔的藏身处",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0144",
+    "english": "Stone Tower Temple",
+    "current": "石塔神殿",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0145",
+    "english": "Beneath the Well",
+    "current": "井底",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0146",
+    "english": "Ghost Hut",
+    "current": "幽灵小屋",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0147",
+    "english": "Music Box House",
+    "current": "八音盒屋",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0148",
+    "english": "Fairy's Fountain",
+    "current": "大精灵之泉",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  },
+  {
+    "id": "0149",
+    "english": "Milk Road",
+    "current": "牛奶之路",
+    "source": "CNmod/mm_text_cn.supplemental.txt; scene-title table"
+  }
+]
