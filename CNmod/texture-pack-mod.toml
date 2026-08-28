@@ -17,5 +17,5 @@ short_description = "《魔吉拉的面具》高清中文语言包(纹理)"
 authors = [ "SilntRavn" ]
 game_id = "mm"
 minimum_recomp_version = "1.2.2"
-dependencies = ["mm_chinese_localization_text:1.0.0"]
+dependencies = []
 optional_dependencies = ["mm_recomp_better_double_sot:1.0.0", "owls_never_quit:1.0.0"]

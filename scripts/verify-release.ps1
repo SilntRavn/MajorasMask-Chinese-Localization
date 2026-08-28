@@ -2,8 +2,8 @@ $ErrorActionPreference = "Stop"
 $RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 $ReleaseRoot = Join-Path $RepoRoot "release"
 $Expected = @{
-    "mm_simplified_chinese.nrm" = "BD1A4E33D219713590553F3E585D8ACEB49133BCE3A8EA8C6D9D890BC742080A"
-    "mm_simplified_chinese_textures.rtz" = "0042D2F430E373D68755822B7F5DD409A064A792691A18332905E84F6504500A"
+    "mm_chinese_localization_text.nrm" = "6338E5D073583A7A39987CD3E7A5146244744751375D69D2AD79C13C5393B3CB"
+    "mm_chinese_localization_texture.rtz" = "9AC7BFA35ECB905363151A3CAF2B74BCE9A66B237A48218B08C0E7A6679D9AFE"
 }
 
 foreach ($Name in $Expected.Keys) {

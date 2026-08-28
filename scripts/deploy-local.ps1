@@ -8,10 +8,13 @@ $Timestamp = Get-Date -Format "yyyyMMdd-HHmmss"
 $BackupRoot = Join-Path $WorkspaceRoot ".local-backups\$Timestamp-pre-deploy"
 
 $Files = @(
-    "mm_simplified_chinese.nrm",
-    "mm_simplified_chinese_textures.rtz"
+    "mm_chinese_localization_text.nrm",
+    "mm_chinese_localization_texture.rtz"
 )
 $LegacyTextureNames = @(
+    "mm_simplified_chinese.nrm",
+    "mm_simplified_chinese_textures.rtz",
+    "mm_multi_save.nrm",
     "zz_mm_simplified_chinese_textures.rtz",
     "MM月陨中文译本_纹理_1.0.0.rtz"
 )

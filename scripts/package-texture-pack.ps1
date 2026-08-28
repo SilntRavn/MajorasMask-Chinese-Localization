@@ -1,5 +1,6 @@
 param(
-    [string]$OutputPath
+    [string]$OutputPath,
+    [string]$Texconv = ""
 )
 
 $ErrorActionPreference = "Stop"
@@ -9,6 +10,9 @@ $SourceRoot = Join-Path $RepoRoot "CNmod\texture-pack-current"
 $ReleaseRoot = Join-Path $RepoRoot "release"
 $WorkspaceRoot = (Resolve-Path (Join-Path $RepoRoot "..")).Path
 $TexturePacker = Join-Path $WorkspaceRoot "Z64RE_CN_Launcher\build-mouse-camera\texture_packer.exe"
+if ([string]::IsNullOrWhiteSpace($Texconv)) {
+    $Texconv = Join-Path $WorkspaceRoot "Z64RE_CN_Mod\CNmod\tools\texconv.exe"
+}
 if ([string]::IsNullOrWhiteSpace($OutputPath)) {
     $OutputPath = Join-Path $ReleaseRoot "mm_simplified_chinese_textures.rtz"
 } else {
@@ -21,7 +25,7 @@ if (-not (Test-Path -LiteralPath (Join-Path $SourceRoot "rt64.json") -PathType L
     throw "Missing rt64.json in texture source: $SourceRoot"
 }
 
-& (Join-Path $PSScriptRoot "build-texture-mipmaps.ps1") -SourceRoot $SourceRoot
+& (Join-Path $PSScriptRoot "build-texture-mipmaps.ps1") -SourceRoot $SourceRoot -Texconv $Texconv
 if (-not (Test-Path -LiteralPath $TexturePacker -PathType Leaf)) {
     throw "Missing RT64 texture_packer: $TexturePacker"
 }

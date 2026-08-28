@@ -7,6 +7,6 @@
   "version": "1.0.0",
   "authors": ["SilntRavn"],
   "minimum_recomp_version": "1.2.2",
-  "dependencies": ["mm_chinese_localization_text:1.0.0"],
+  "dependencies": [],
   "optional_dependencies": ["mm_recomp_better_double_sot:1.0.0", "owls_never_quit:1.0.0"]
 }
