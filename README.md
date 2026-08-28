@@ -12,5 +12,5 @@
 
 从 `release/` 下载并安装以下两个文件：
 
-- `mm_simplified_chinese.nrm`
-- `mm_simplified_chinese_textures.rtz`
+- `mm_chinese_localization_text.nrm`
+- `mm_chinese_localization_texture.rtz`
